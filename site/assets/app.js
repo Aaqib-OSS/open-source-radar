@@ -122,20 +122,40 @@
     element.title = exactDate(isoDate);
   }
 
+  // How old the data is ("5 hours ago"), translated by Intl.RelativeTimeFormat with the page locale.
+  // Under a minute, or a clock that runs a little behind, reads as "this minute". Invalid dates give "".
+  function dataAge(isoDate, now = Date.now()) {
+    const at = Date.parse(isoDate);
+    if (Number.isNaN(at)) return "";
+    const minutes = Math.floor((now - at) / 60000);
+    if (minutes < 1) return new Intl.RelativeTimeFormat(locale, { numeric: "auto" }).format(0, "minute");
+    const rtf = new Intl.RelativeTimeFormat(locale, { numeric: "always" });
+    if (minutes < 60) return rtf.format(-minutes, "minute");
+    if (minutes < 24 * 60) return rtf.format(-Math.floor(minutes / 60), "hour");
+    return rtf.format(-Math.floor(minutes / (24 * 60)), "day");
+  }
+
   // Footer sentence with only the date inside a <time>, like updated_time in scripts/radar.py.
   // The translated text is split at the {date} placeholder, so no string is parsed as HTML.
   const DATE_MARK = "\uE000";
   function setUpdated(element, isoDate, dateText) {
     const text = t("footer.updated", { date: DATE_MARK });
     const at = text.indexOf(DATE_MARK);
+    const parsed = Date.parse(isoDate);
     // A missing or broken generated_at would give an invalid datetime attribute, so keep plain text then.
-    if (at < 0 || Number.isNaN(Date.parse(isoDate))) {
+    if (at < 0 || Number.isNaN(parsed)) {
       element.textContent = text.replaceAll(DATE_MARK, dateText);
       return;
     }
+    const exact = new Date(parsed).toLocaleString(locale, {
+      dateStyle: "medium",
+      timeStyle: "short",
+      timeZone: "UTC",
+    });
     const time = document.createElement("time");
     time.dateTime = isoDate;
     time.textContent = dateText;
+    time.title = `${exact} UTC (${dataAge(isoDate)})`;
     element.replaceChildren(text.slice(0, at), time, text.slice(at + DATE_MARK.length).replaceAll(DATE_MARK, dateText));
   }
 
