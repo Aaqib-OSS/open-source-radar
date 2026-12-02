@@ -2736,7 +2736,7 @@ class FeedControlCharTests(unittest.TestCase):
                 )
                 root = ET.parse(Path(tmp) / "site" / "feeds" / "python.xml").getroot()
                 item = root.find("./channel/item")
-                self.assertEqual(item.findtext("title"), "Fix tab\tand escape")
+                self.assertEqual(item.findtext("title"), "Fix tab and escape")
                 self.assertEqual(item.findtext("category"), "good first issue")
             finally:
                 radar.ROOT = original_root
@@ -2782,6 +2782,55 @@ class TopicRssFeedTests(unittest.TestCase):
         self.assertIsNotNone(item)
         self.assertEqual(item.find("title").text, "Fix something")
         self.assertEqual(item.find("link").text, "https://github.com/owner/repo/issues/42")
+
+    def test_rss_feed_drops_leading_emoji_shortcodes(self):
+        fake_issues = [
+            {
+                "title": ":memo: Fix docs",
+                "url": "https://github.com/owner/repo/issues/1",
+                "repo": "owner/repo",
+                "created": "2026-10-01T12:00:00+00:00",
+                "labels": ["good first issue"],
+            },
+            {
+                "title": ":bug:",
+                "url": "https://github.com/owner/repo/issues/2",
+                "repo": "owner/repo",
+                "created": "2026-10-01T11:00:00+00:00",
+                "labels": ["good first issue"],
+            },
+        ]
+        fake_repos = {"owner/repo": {"stars": 120}}
+        tree = radar._build_rss_tree(
+            title="Python",
+            slug="python",
+            items=fake_issues,
+            repositories=fake_repos,
+            generated_at="2026-10-02T00:00:00+00:00",
+            feed_url_prefix="",
+            page_url_segment="by-language",
+        )
+        titles = [item.find("title").text for item in tree.findall("./channel/item")]
+        self.assertEqual(titles, ["Fix docs", ":bug:"])
+
+    def test_rss_title_control_char_between_words_becomes_a_space(self):
+        issue = {
+            "title": ":memo: Fix\x0bdocs",
+            "url": "https://github.com/owner/repo/issues/3",
+            "repo": "owner/repo",
+            "created": "2026-10-01T12:00:00+00:00",
+            "labels": [],
+        }
+        tree = radar._build_rss_tree(
+            title="Python",
+            slug="python",
+            items=[issue],
+            repositories={"owner/repo": {"stars": 1}},
+            generated_at="2026-10-02T00:00:00+00:00",
+            feed_url_prefix="",
+            page_url_segment="by-language",
+        )
+        self.assertEqual(tree.find("./channel/item/title").text, "Fix docs")
 
     def test_language_feed_has_no_topics_prefix(self):
         tree = radar._build_rss_tree(
