@@ -1,10 +1,10 @@
 # C# issues
 
-**224** open issues (61 labeled for beginners) across **77** active C# projects.
+**226** open issues (62 labeled for beginners) across **77** active C# projects.
 
 [C# quickstart](../../languages/csharp.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/csharp.xml)
 
-> Updated automatically on **2026-12-02 04:30 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-02 15:25 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,7 +12,8 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [Problem with counting in the workflow loop](https://github.com/OrchardCMS/OrchardCore/issues/6912) 💬 12 | [OrchardCMS/OrchardCore](https://github.com/OrchardCMS/OrchardCore) | 8.2k | 🟢 beginner | 2026-12-01 | [📘 guide](https://github.com/OrchardCMS/OrchardCore/blob/HEAD/CONTRIBUTING.md) |
+| [Slime jet organelle doesn't play dissolve animation on cell death](https://github.com/Revolutionary-Games/Thrive/issues/4826) 💬 2 | [Revolutionary-Games/Thrive](https://github.com/Revolutionary-Games/Thrive) | 3.9k | 🟢 beginner | 2026-12-02 | 📄 AI policy · [📘 guide](https://github.com/Revolutionary-Games/Thrive/blob/HEAD/CONTRIBUTING.md) |
+| [Block mutator shouldn't remove blocks that only return default](https://github.com/stryker-mutator/stryker-net/issues/2000) 💬 4 | [stryker-mutator/stryker-net](https://github.com/stryker-mutator/stryker-net) | 2.2k | 🟢 beginner | 2026-12-02 | [📘 guide](https://github.com/stryker-mutator/stryker-net/blob/HEAD/CONTRIBUTING.md) |
 | [Skia: InlineUIContainer shifted right after a wrapped line that starts with a leading-space run](https://github.com/unoplatform/uno/issues/25348) | [unoplatform/uno](https://github.com/unoplatform/uno) | 10.1k | 🟢 beginner | 2026-11-30 | [📘 guide](https://github.com/unoplatform/uno/blob/HEAD/CONTRIBUTING.md) |
 | [macOS: TextBox selection changes never reach the native AX element (AXSelectedTextRange stays {0,0})](https://github.com/unoplatform/uno/issues/25246) | [unoplatform/uno](https://github.com/unoplatform/uno) | 10.1k | 🟢 beginner | 2026-11-30 | [📘 guide](https://github.com/unoplatform/uno/blob/HEAD/CONTRIBUTING.md) |
 | [With nothing focused, key events are raised above Window.Content, so KeyDown handlers on Window.Content stop…](https://github.com/unoplatform/uno/issues/25004) | [unoplatform/uno](https://github.com/unoplatform/uno) | 10.1k | 🟢 beginner | 2026-11-30 | [📘 guide](https://github.com/unoplatform/uno/blob/HEAD/CONTRIBUTING.md) |
@@ -159,6 +160,7 @@
 | [DataFrame GetMutableBuffer method and ReadOnlyBuffer issues](https://github.com/dotnet/machinelearning/issues/6715) 💬 1 | [dotnet/machinelearning](https://github.com/dotnet/machinelearning) | 9.4k | 🟡 help wanted | 2026-09-29 | ✍️ CLA · [📘 guide](https://github.com/dotnet/machinelearning/blob/HEAD/CONTRIBUTING.md) |
 | [\[Proposal\] DataFrame Arithmetic and Computation API](https://github.com/dotnet/machinelearning/issues/6905) 💬 3 | [dotnet/machinelearning](https://github.com/dotnet/machinelearning) | 9.4k | 🟡 help wanted | 2026-09-29 | ✍️ CLA · [📘 guide](https://github.com/dotnet/machinelearning/blob/HEAD/CONTRIBUTING.md) |
 | [Compression: Add threshold for compression](https://github.com/dotnet/aspnetcore/issues/5994) 💬 12 | [dotnet/aspnetcore](https://github.com/dotnet/aspnetcore) | 38.6k | 🟡 help wanted | 2026-09-28 | ✍️ CLA · [📘 guide](https://github.com/dotnet/aspnetcore/blob/HEAD/CONTRIBUTING.md) |
+| [Linux port](https://github.com/lively-community/lively/issues/220) 💬 40 | [lively-community/lively](https://github.com/lively-community/lively) | 20.3k | 🟡 help wanted | 2026-09-28 | [📘 guide](https://github.com/lively-community/lively/blob/HEAD/CONTRIBUTING.md) |
 | [Add OnBindingContextChanging](https://github.com/dotnet/maui/issues/24804) 💬 6 | [dotnet/maui](https://github.com/dotnet/maui) | 23.3k | 🟢 beginner | 2026-09-27 | ✍️ CLA · [📘 guide](https://github.com/dotnet/maui/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Add option to Dump service and config summary](https://github.com/winsw/winsw/issues/193) 💬 2 | [winsw/winsw](https://github.com/winsw/winsw) | 14.5k | 🟢 beginner | 2026-09-27 | [📘 guide](https://github.com/winsw/winsw/blob/HEAD/CONTRIBUTING.md) |
 | [Clean up csproj files](https://github.com/dotnet/eShop/issues/26) 💬 3 | [dotnet/eShop](https://github.com/dotnet/eShop) | 11.1k | 🟢 beginner | 2026-09-26 | [📘 guide](https://github.com/dotnet/eShop/blob/HEAD/CONTRIBUTING.md) |
@@ -210,7 +212,5 @@
 | [Github copilot not setting bearer token on acces to tools.](https://github.com/modelcontextprotocol/csharp-sdk/issues/1166) 💬 2 | [modelcontextprotocol/csharp-sdk](https://github.com/modelcontextprotocol/csharp-sdk) | 4.7k | 🟡 help wanted | 2026-07-27 | [📘 guide](https://github.com/modelcontextprotocol/csharp-sdk/blob/HEAD/CONTRIBUTING.md) |
 | [Add tab completion for CLI switches and task names](https://github.com/cake-build/cake/issues/2974) 💬 1 | [cake-build/cake](https://github.com/cake-build/cake) | 4.2k | 🟡 help wanted | 2026-07-27 | [📘 guide](https://github.com/cake-build/cake/blob/HEAD/CONTRIBUTING.md) |
 | [Bring back history editing](https://github.com/microsoft/calculator/issues/163) 💬 10 | [microsoft/calculator](https://github.com/microsoft/calculator) | 31.1k | 🟡 help wanted | 2026-07-24 | ✍️ CLA · [📘 guide](https://github.com/microsoft/calculator/blob/HEAD/CONTRIBUTING.md) |
-| [Provide an optional value comparer for JsonDocument/JsonElement](https://github.com/npgsql/efcore.pg/issues/1393) 💬 5 | [npgsql/efcore.pg](https://github.com/npgsql/efcore.pg) | 1.9k | 🟢 beginner | 2026-07-22 |  |
-| [Mouse wheel zoom not working when EnableSwapChainRendering = True](https://github.com/helix-toolkit/helix-toolkit/issues/833) 💬 17 | [helix-toolkit/helix-toolkit](https://github.com/helix-toolkit/helix-toolkit) | 2.3k | 🟡 help wanted | 2026-07-21 |  |
 
-Showing the 200 most recently updated. See all 224 on the website.
+Showing the 200 most recently updated. See all 226 on the website.
