@@ -2,7 +2,7 @@
 
 "আমি অবদান রাখতে চাই" থেকে "আমার pull request merge হয়েছে" পর্যন্ত একটি ব্যবহারিক পথ।
 
-[English version](../README.md) · বাংলা অনুবাদ চলছে। যে অধ্যায়গুলো এখনও অনুবাদ হয়নি, সেগুলোর লিংক ইংরেজি সংস্করণে যায়।
+[English version](../README.md) · সব অধ্যায় (১ থেকে ১০), FAQ আর শব্দকোষ বাংলায় অনুবাদ করা হয়েছে।
 
 | # | অধ্যায় |
 | --- | --- |
@@ -10,7 +10,7 @@
 | 2 | [আপনার টুলগুলো সেট আপ করুন](02-setup.md) |
 | 3 | [একটি প্রজেক্ট বেছে নিন](03-choose-a-project.md) |
 | 4 | [শেষ করতে পারবেন এমন একটি issue খুঁজুন](04-find-an-issue.md) |
-| 5 | [Your first pull request](../05-first-pull-request.md) (English) |
+| 5 | [আপনার প্রথম pull request, ধাপে ধাপে](05-first-pull-request.md) |
 | 6 | [শুরু করার আগে যে নিয়মগুলো যাচাই করবেন](06-rules-before-you-start.md) |
 | 7 | [মেইনটেইনারদের সঙ্গে যোগাযোগ](07-communication.md) |
 | 8 | [Review, feedback এবং প্রত্যাখ্যান](08-reviews.md) |
