@@ -158,12 +158,26 @@
   }
 
   // Put "(5 hours ago)" right after the date, wherever the translation puts {date}. Without a
-  // <time> element (broken generated_at) the hint goes at the end instead.
+  // <time> element (broken generated_at) the hint goes at the end instead. It is its own element
+  // so that a tab left open can keep it current.
   function addAgeHint(element, age) {
-    const hint = ` (${age})`;
+    const hint = document.createElement("span");
+    hint.className = "age-hint";
+    hint.textContent = ` (${age})`;
     const time = element.querySelector("time");
     if (time) time.after(hint);
     else element.append(hint);
+  }
+
+  // Recomputed, not frozen at load: the page can sit in a tab for hours. The hover title on the
+  // date carries the same age, so it is refreshed too.
+  function refreshAgeHint(element, isoDate) {
+    const age = dataAge(isoDate);
+    if (!age) return;
+    const hint = element.querySelector(".age-hint");
+    if (hint) hint.textContent = ` (${age})`;
+    const time = element.querySelector("time");
+    if (time) time.title = time.title.replace(/\([^()]*\)$/, `(${age})`);
   }
 
   // The refresh runs twice a day, so data older than 2 days means a run failed.
@@ -733,7 +747,10 @@
     }));
 
     const age = dataAge(data.generated_at);
-    if (age) addAgeHint(updated, age);
+    if (age) {
+      addAgeHint(updated, age);
+      setInterval(() => refreshAgeHint(updated, data.generated_at), 60 * 1000);
+    }
     if (isStale(data.generated_at)) {
       const note = document.createElement("strong");
       note.className = "stale-note";
