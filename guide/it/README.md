@@ -17,4 +17,8 @@ Un percorso pratico da «Voglio contribuire» a «La mia pull request è stata u
 | 9 | [Continuare il percorso](../09-keep-going.md) (Inglese) |
 | 10 | [Leggere una codebase](10-reading-a-codebase.md) |
 
+Può esserti utile anche:
+
+- [Glossario](glossary.md): fork, upstream, rebase, squash, CI, DCO e gli altri termini, spiegati in una riga ciascuno.
+
 Vuoi contribuire alla traduzione? Consulta le [issue aperte](https://github.com/TanbirRamim/open-source-radar/issues?q=is%3Aissue+is%3Aopen+Italian).
