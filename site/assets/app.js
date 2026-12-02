@@ -725,6 +725,8 @@
     }));
 
     // append keeps the <time> element that setUpdated built.
+    const age = dataAge(data.generated_at);
+    if (age) updated.append(` (${age})`);
     if (isStale(data.generated_at)) {
       const note = document.createElement("strong");
       note.className = "stale-note";
