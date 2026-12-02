@@ -4020,3 +4020,49 @@ class RadarStarLinkTests(unittest.TestCase):
             for page in ("beginner/go/index.html", "beginner/index.html"):
                 text = (Path(tmp) / "site" / page).read_text(encoding="utf-8")
                 self.assertIn("Star on GitHub (66)</a>", text, page)
+
+
+class FeedIndexAgeHintTests(unittest.TestCase):
+    """The feed index prints the date; the browser adds how old it is, and keeps it current."""
+
+    GENERATED_AT = "2026-10-04T12:00:00+00:00"
+
+    def render_index(self) -> str:
+        with tempfile.TemporaryDirectory() as tmp:
+            original_root = radar.ROOT
+            radar.ROOT = Path(tmp)
+            try:
+                radar.render_language_feeds({"Python": "python"}, {}, [], self.GENERATED_AT, {"topics": {}})
+                return (Path(tmp) / "site" / "feeds" / "index.html").read_text(encoding="utf-8")
+            finally:
+                radar.ROOT = original_root
+
+    def age_script(self, index_html: str) -> str:
+        match = re.search(r'<script id="age-hint">(.*?)</script>', index_html, re.DOTALL)
+        self.assertIsNotNone(match, "the age hint script is missing from the feed index")
+        return match.group(1)
+
+    def hint_at(self, now: str) -> list[str]:
+        script = self.age_script(self.render_index())
+        harness = (
+            "const added = [];"
+            'const time = { getAttribute: () => "2026-10-04T12:00:00+00:00",'
+            " after: (part) => added.push(part.textContent) };"
+            "const document = { querySelector: () => time,"
+            ' createElement: () => ({ textContent: "", className: "" }) };'
+            "const setInterval = () => {};"
+            f"Date = {{ parse: Date.parse, now: () => Date.parse({json.dumps(now)}) }};"
+            f"{script}\nconsole.log(JSON.stringify(added));"
+        )
+        result = subprocess.run(["node", "-e", harness], capture_output=True, text=True, check=True)
+        return json.loads(result.stdout)
+
+    def test_the_age_is_appended_to_the_date_in_the_browser(self):
+        self.assertEqual(self.hint_at("2026-10-04T17:00:00Z"), [" (5 hours ago)"])
+
+    def test_the_wording_matches_the_site_footer(self):
+        self.assertEqual(self.hint_at("2026-10-05T13:00:00Z"), [" (1 day ago)"])
+        self.assertEqual(self.hint_at("2026-10-04T11:57:00Z"), [" (this minute)"])
+
+    def test_the_age_is_recomputed_so_an_open_tab_does_not_go_stale(self):
+        self.assertIn("setInterval(write, 60000)", self.age_script(self.render_index()))
