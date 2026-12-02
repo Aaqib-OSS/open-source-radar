@@ -3158,6 +3158,33 @@ class SectionHeadingTests(unittest.TestCase):
 
 
 class BeginnerHubTests(unittest.TestCase):
+    def test_empty_beginner_page_is_not_written(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(radar, "ROOT", Path(tmp)):
+            written = radar._write_beginner_page("beginner/go/", "Go", [], None, None, "2026-11-08T10:00:00Z")
+            page = Path(tmp) / "site" / "beginner" / "go" / "index.html"
+            self.assertFalse(written)
+            self.assertFalse(page.exists())
+            self.assertFalse(page.parent.exists())
+
+    def test_language_with_only_help_wanted_issues_gets_no_page_or_sibling_link(self):
+        repositories = {"a/b": {"language": "Go", "buckets": []}, "c/d": {"language": "Rust", "buckets": []}}
+        issue = {
+            "repo": "a/b",
+            "level": "beginner",
+            "created": "2026-11-07",
+            "title": "Fix it",
+            "url": "https://github.com/a/b/issues/1",
+        }
+        issues = [issue, {**issue, "repo": "c/d", "level": "help-wanted", "url": "https://github.com/c/d/issues/1"}]
+        with tempfile.TemporaryDirectory() as tmp, patch.object(radar, "ROOT", Path(tmp)):
+            written = radar.render_language_pages(
+                {"Go": "go", "Rust": "rust"}, repositories, issues, "2026-11-08T10:00:00Z"
+            )
+            beginner = Path(tmp) / "site" / "beginner"
+            self.assertEqual(written, ["go"])
+            self.assertFalse((beginner / "rust").exists())
+            self.assertNotIn('href="../rust/"', (beginner / "go" / "index.html").read_text(encoding="utf-8"))
+
     def test_hub_links_every_page_with_counts_and_is_in_sitemap(self):
         import tempfile
 
