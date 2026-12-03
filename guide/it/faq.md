@@ -104,9 +104,9 @@ Non sempre. Magari qualcuno l'ha risolta prima di te, oppure il progetto preferi
 <a id="does-a-merged-pr-in-a-small-project-count"></a>
 ### Una PR unita in un piccolo progetto conta?
 
-Sì. Una pull request unita è un lavoro vero, fatto in pubblico, a prescindere dalle dimensioni del progetto. Poche modifiche unite in un progetto a cui tieni valgono più di tante correzioni di una riga sparse tra molti repository. Vedi il [capitolo 9](../09-keep-going.md) (in inglese).
+Sì. Una pull request unita è un lavoro vero, fatto in pubblico, a prescindere dalle dimensioni del progetto. Poche modifiche unite in un progetto a cui tieni valgono più di tante correzioni di una riga sparse tra molti repository. Vedi il [capitolo 9](09-keep-going.md).
 
 <a id="what-should-i-do-next"></a>
 ### Cosa devo fare dopo?
 
-Resta nello stesso progetto. Sai già come si fa la build e come lavorano i manutentori nelle review. Scegli una issue un po' più grande, aiuta a fare il triage di quelle nuove o fai la review della pull request di qualcun altro. Vedi il [capitolo 9](../09-keep-going.md) (in inglese).
+Resta nello stesso progetto. Sai già come si fa la build e come lavorano i manutentori nelle review. Scegli una issue un po' più grande, aiuta a fare il triage di quelle nuove o fai la review della pull request di qualcun altro. Vedi il [capitolo 9](09-keep-going.md).
