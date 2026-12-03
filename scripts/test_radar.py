@@ -2116,6 +2116,7 @@ class LanguageFeedTests(unittest.TestCase):
                     items[0].findtext("pubDate"),
                     "Sun, 20 Sep 2026 00:00:00 +0000",
                 )
+                self.assertEqual(root.findtext("./channel/language"), "en")
                 self.assertEqual(
                     root.findtext("./channel/lastBuildDate"),
                     "Sun, 04 Oct 2026 12:00:00 +0000",
@@ -2275,6 +2276,7 @@ class LanguageFeedTests(unittest.TestCase):
                 root = ET.parse(feeds / "all.xml").getroot()
                 self.assertEqual([i.findtext("title") for i in root.findall("./channel/item")], ["New", "Old"])
                 self.assertEqual(root.findtext("./channel/link"), radar.SITE_URL)
+                self.assertEqual(root.findtext("./channel/language"), "en")
                 index = (feeds / "index.html").read_text(encoding="utf-8")
                 self.assertIn('<a href="all.xml">All beginner issues (2)</a>', index)
                 self.assertIn('href="all.xml"', index.split("</head>")[0])
@@ -2339,6 +2341,7 @@ class LanguageFeedTests(unittest.TestCase):
                     channel.findtext("link"),
                     "https://tanbirramim.github.io/open-source-radar/beginner/topic/ai-ml/",
                 )
+                self.assertEqual(channel.findtext("language"), "en")
                 self.assertEqual(channel.findtext("lastBuildDate"), "Sun, 04 Oct 2026 12:00:00 +0000")
                 self.assertEqual(channel.findtext("item/description"), "owner/repo · 100 stars")
             finally:
