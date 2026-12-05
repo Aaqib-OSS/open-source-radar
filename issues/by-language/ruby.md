@@ -1,10 +1,10 @@
 # Ruby issues
 
-**79** open issues (56 labeled for beginners) across **25** active Ruby projects.
+**80** open issues (56 labeled for beginners) across **25** active Ruby projects.
 
 [Ruby quickstart](../../languages/ruby.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/ruby.xml)
 
-> Updated automatically on **2026-12-04 14:49 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-05 00:41 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,6 +12,7 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [Refactor 'TagQuery#parse_query''s metatag matching switch to use a jump table](https://github.com/e621ng/e621ng/issues/1766) 💬 1 | [e621ng/e621ng](https://github.com/e621ng/e621ng) | 605 | 🟡 help wanted | 2026-12-04 |  |
 | [Full translation into Portuguese](https://github.com/manyfold3d/manyfold/issues/2797) 💬 2 | [manyfold3d/manyfold](https://github.com/manyfold3d/manyfold) | 2.3k | 🟡 help wanted | 2026-12-01 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/manyfold3d/manyfold/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Deleting the second copy of a private message returns 500 when its notification exists](https://github.com/lobsters/lobsters/issues/2238) | [lobsters/lobsters](https://github.com/lobsters/lobsters) | 4.9k | 🟢 beginner | 2026-11-30 | [📘 guide](https://github.com/lobsters/lobsters/blob/HEAD/CONTRIBUTING.md) |
 | [Add ability to modify PR rather than just add comments](https://github.com/danger/danger/issues/825) 💬 5 | [danger/danger](https://github.com/danger/danger) | 5.7k | 🟡 help wanted | 2026-11-29 |  |
