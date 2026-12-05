@@ -161,6 +161,16 @@ class GuideProgressTests(unittest.TestCase):
         self.assertIn("[Español (Spanish)](es/README.md) | 3 of 3 pages (100%) | nothing |", rows[0])
         self.assertIn("[Polski (Polish)](pl/README.md) | 1 of 3 pages (33%) | 1, glossary |", rows[1])
 
+    def test_every_language_has_native_name(self):
+        import guide_progress as gp
+
+        self.assertEqual(set(gp.NATIVE), set(ap.LANGUAGES))
+        for code, english in ap.LANGUAGES.items():
+            native, _, suffix = gp.NATIVE[code].rpartition(" (")
+            self.assertEqual(suffix, f"{english})", code)
+            self.assertTrue(native.strip(), code)
+            self.assertNotEqual(native, english, code)
+
     def test_guide_readme_table_is_up_to_date(self):
         import guide_progress as gp
 
