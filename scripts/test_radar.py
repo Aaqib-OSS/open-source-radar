@@ -18,6 +18,22 @@ from urllib.error import HTTPError, URLError
 import radar
 
 
+class ClockTests(unittest.TestCase):
+    def test_now_utc_returns_a_timezone_aware_utc_datetime(self):
+        value = radar.now_utc()
+
+        self.assertIsInstance(value, dt.datetime)
+        self.assertIsNotNone(value.tzinfo)
+        self.assertEqual(value.utcoffset(), dt.timedelta(0))
+
+    def test_now_utc_can_be_compared_with_github_timestamps(self):
+        # GitHub sends "Z" timestamps; mixing naive and aware datetimes would raise TypeError here.
+        before = radar.iso_to_datetime(dt.datetime.now(dt.UTC).strftime("%Y-%m-%dT%H:%M:%SZ"))
+        value = radar.now_utc()
+        self.assertLessEqual(before, value)
+        self.assertLess(value - before, dt.timedelta(minutes=1))
+
+
 class GitHubRequestTests(unittest.TestCase):
     url = "https://api.github.com/graphql"
 
