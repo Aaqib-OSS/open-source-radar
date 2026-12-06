@@ -793,7 +793,17 @@
     const shortcuts = document.getElementById("shortcuts");
     document.getElementById("shortcuts-open").addEventListener("click", () => shortcuts.showModal());
 
+    // j / k move by card, so focus on a label or repo link inside a card still counts as that issue.
+    function focusIssue(step) {
+      const cards = [...list.children];
+      const current = cards.findIndex((card) => card.contains(document.activeElement));
+      const next = current === -1 ? (step > 0 ? 0 : -1) : current + step;
+      cards[next]?.querySelector(".issue-title")?.focus();
+    }
+
     document.addEventListener("keydown", (event) => {
+      if (event.ctrlKey || event.metaKey || event.altKey) return;
+
       if (
         event.key === "?" &&
         !shortcuts.open &&
@@ -809,6 +819,26 @@
       ) {
         event.preventDefault();
         form.elements.q.focus();
+      }
+
+      if (
+        event.key === "j" &&
+        !shortcuts.open &&
+        !document.activeElement?.isContentEditable &&
+        !["INPUT", "SELECT", "TEXTAREA"].includes(document.activeElement?.tagName)
+      ) {
+        event.preventDefault();
+        focusIssue(1);
+      }
+
+      if (
+        event.key === "k" &&
+        !shortcuts.open &&
+        !document.activeElement?.isContentEditable &&
+        !["INPUT", "SELECT", "TEXTAREA"].includes(document.activeElement?.tagName)
+      ) {
+        event.preventDefault();
+        focusIssue(-1);
       }
 
       if (event.key === "Escape" && document.activeElement === form.elements.q) {
