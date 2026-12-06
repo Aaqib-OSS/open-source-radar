@@ -287,6 +287,7 @@ Thank you to everyone who has made the radar better:
 - [@rishav-raj-genx](https://github.com/rishav-raj-genx): native names for every guide language in the translation table ([#763](https://github.com/TanbirRamim/open-source-radar/pull/763))
 - [@aniketShukla1605](https://github.com/aniketShukla1605): tests for the weekly digest dry run and empty week ([#764](https://github.com/TanbirRamim/open-source-radar/pull/764))
 - [@Divyanshgupta2580](https://github.com/Divyanshgupta2580): the Docs chip on documentation issue cards ([#769](https://github.com/TanbirRamim/open-source-radar/pull/769))
+- [@MonarcH-22](https://github.com/MonarcH-22): documentation issue links on the beginner pages ([#770](https://github.com/TanbirRamim/open-source-radar/pull/770))
 
 Your name goes here with your first merged pull request. And if the radar helped you, please give it a star: it's the simplest way to help other newcomers find it.
 
