@@ -1,10 +1,10 @@
 # C++ issues
 
-**322** open issues (105 labeled for beginners) across **95** active C++ projects.
+**321** open issues (105 labeled for beginners) across **95** active C++ projects.
 
 [C++ quickstart](../../languages/cpp.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/cpp.xml)
 
-> Updated automatically on **2026-12-06 15:18 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-07 00:12 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -13,6 +13,7 @@
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
 | [brew services or lanuchctl support in the macOS](https://github.com/ClickHouse/ClickHouse/issues/61756) 💬 2 | [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse) | 51.4k | 🟡 help wanted | 2026-12-06 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/ClickHouse/ClickHouse/blob/HEAD/CONTRIBUTING.md) |
+| [UI/UX: Preferences dialog needs some polishing](https://github.com/FreeCAD/FreeCAD/issues/28272) 💬 2 | [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) | 36.2k | 🟢 beginner | 2026-12-06 | ⚠️ AI restricted · [📘 guide](https://github.com/FreeCAD/FreeCAD/blob/HEAD/CONTRIBUTING.md) |
 | [Draft: svgDiscretization is obsolete](https://github.com/FreeCAD/FreeCAD/issues/12735) 💬 4 | [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) | 36.2k | 🟢 beginner | 2026-12-06 | ⚠️ AI restricted · [📘 guide](https://github.com/FreeCAD/FreeCAD/blob/HEAD/CONTRIBUTING.md) |
 | [≥1 s delay reopening the main window after it is closed by unfocusing (KDE Plasma?)](https://github.com/hluk/CopyQ/issues/3634) 💬 17 | [hluk/CopyQ](https://github.com/hluk/CopyQ) | 12.8k | 🟡 help wanted | 2026-12-06 |  |
 | [Distorted rings from Saturn when using some projections](https://github.com/Stellarium/stellarium/issues/1915) 💬 3 | [Stellarium/stellarium](https://github.com/Stellarium/stellarium) | 10.2k | 🟡 help wanted | 2026-12-06 | [📘 guide](https://github.com/Stellarium/stellarium/blob/HEAD/CONTRIBUTING.md) |
@@ -111,8 +112,6 @@
 | [Support Falco running with sandboxed runtimes](https://github.com/falcosecurity/falco/issues/1413) 💬 61 | [falcosecurity/falco](https://github.com/falcosecurity/falco) | 9.7k | 🟡 help wanted | 2026-11-18 |  |
 | [linux: GetBounds doesn't consider window decoration. SetBounds does.](https://github.com/chromiumembedded/cef/issues/3477) 💬 1 | [chromiumembedded/cef](https://github.com/chromiumembedded/cef) | 4.9k | 🟡 help wanted | 2026-11-18 | 🤖 disclose AI use · [📘 guide](https://github.com/chromiumembedded/cef/blob/HEAD/CONTRIBUTING.md) |
 | [Continued issues with the shell extension](https://github.com/microsoft/terminal/issues/14185) 💬 48 | [microsoft/terminal](https://github.com/microsoft/terminal) | 105.6k | 🟡 help wanted | 2026-11-17 | 🤖 disclose AI use · [📘 guide](https://github.com/microsoft/terminal/blob/HEAD/CONTRIBUTING.md) |
-| [LDraw support](https://github.com/f3d-app/f3d/issues/3573) 💬 3 | [f3d-app/f3d](https://github.com/f3d-app/f3d) | 5.2k | 🟢 beginner | 2026-11-16 | 🤖 disclose AI use · [📘 guide](https://github.com/f3d-app/f3d/blob/HEAD/CONTRIBUTING.md) |
-| [Wayland: Copy and paste issue](https://github.com/FreeCAD/FreeCAD/issues/15198) 💬 32 | [FreeCAD/FreeCAD](https://github.com/FreeCAD/FreeCAD) | 36.2k | 🟡 help wanted | 2026-11-15 | ⚠️ AI restricted · [📘 guide](https://github.com/FreeCAD/FreeCAD/blob/HEAD/CONTRIBUTING.md) |
 | [Sequential download option in GUI](https://github.com/transmission/transmission/issues/7370) 💬 11 | [transmission/transmission](https://github.com/transmission/transmission) | 15.5k | 🟡 help wanted | 2026-11-15 | [📘 guide](https://github.com/transmission/transmission/blob/HEAD/CONTRIBUTING.md) |
 | [macOS 27.2: crash (EXC_BREAKPOINT) in QImage::toCGImage when hovering the toolbar handle (Qt 6.11.1, QTBUG-14…](https://github.com/hluk/CopyQ/issues/3785) | [hluk/CopyQ](https://github.com/hluk/CopyQ) | 12.8k | 🟡 help wanted | 2026-11-14 |  |
 | [\[Feature request\] Capture a Scrolling Screenshot](https://github.com/flameshot-org/flameshot/issues/1130) 💬 25 | [flameshot-org/flameshot](https://github.com/flameshot-org/flameshot) | 31.8k | 🟡 help wanted | 2026-11-13 | [📘 guide](https://github.com/flameshot-org/flameshot/blob/HEAD/docs/CONTRIBUTING.md) |
@@ -155,7 +154,7 @@
 | [webdav 删除文件报错，实际已经删除。文件夹和文件按名称排序异常](https://github.com/filecxx/FileCentipede/issues/656) 💬 1 | [filecxx/FileCentipede](https://github.com/filecxx/FileCentipede) | 11k | 🟢 beginner | 2026-10-24 |  |
 | [这个网址的视频能下载但是不能播放](https://github.com/filecxx/FileCentipede/issues/702) 💬 3 | [filecxx/FileCentipede](https://github.com/filecxx/FileCentipede) | 11k | 🟢 beginner | 2026-10-24 |  |
 | [proto defined enums conflicts with globally defined variables using protoc cpp](https://github.com/protocolbuffers/protobuf/issues/8953) 💬 3 | [protocolbuffers/protobuf](https://github.com/protocolbuffers/protobuf) | 72.2k | 🟡 help wanted | 2026-10-22 | ✍️ CLA · [📘 guide](https://github.com/protocolbuffers/protobuf/blob/HEAD/CONTRIBUTING.md) |
-| [Remove dr_wav.h](https://github.com/ggml-org/whisper.cpp/issues/165) 💬 3 | [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp) | 55.9k | 🟢 beginner | 2026-10-22 | ⚠️ AI restricted · [📘 guide](https://github.com/ggml-org/whisper.cpp/blob/HEAD/CONTRIBUTING.md) |
+| [Remove dr_wav.h](https://github.com/ggml-org/whisper.cpp/issues/165) 💬 3 | [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp) | 56k | 🟢 beginner | 2026-10-22 | ⚠️ AI restricted · [📘 guide](https://github.com/ggml-org/whisper.cpp/blob/HEAD/CONTRIBUTING.md) |
 | [Some icons are blurry or inconsistent in size on Android 16 / Fairphone](https://github.com/organicmaps/organicmaps/issues/13596) 💬 1 | [organicmaps/organicmaps](https://github.com/organicmaps/organicmaps) | 16.3k | 🟢 beginner | 2026-10-22 | 🔏 DCO · [📘 guide](https://github.com/organicmaps/organicmaps/blob/HEAD/CONTRIBUTING.md) |
 | [Allow NPCs to milk cows](https://github.com/CleverRaven/Cataclysm-DDA/issues/86410) 💬 2 | [CleverRaven/Cataclysm-DDA](https://github.com/CleverRaven/Cataclysm-DDA) | 13.6k | 🟢 beginner | 2026-10-22 | [📘 guide](https://github.com/CleverRaven/Cataclysm-DDA/blob/HEAD/CONTRIBUTING.md) |
 | [Permission denied while reading dnsmasq.hosts](https://github.com/canonical/multipass/issues/4108) 💬 10 | [canonical/multipass](https://github.com/canonical/multipass) | 9.5k | 🟡 help wanted | 2026-10-22 | ✍️ CLA · 🔏 DCO · [📘 guide](https://github.com/canonical/multipass/blob/HEAD/CONTRIBUTING.md) |
@@ -212,5 +211,6 @@
 | [CopyQ Creates a Blank Unclosable Window, Subsequently opens Second Window](https://github.com/hluk/CopyQ/issues/1228) 💬 13 | [hluk/CopyQ](https://github.com/hluk/CopyQ) | 12.8k | 🟡 help wanted | 2026-09-27 |  |
 | [dyanamic window state should support windows split with aero snap](https://github.com/TranslucentTB/TranslucentTB/issues/116) 💬 12 | [TranslucentTB/TranslucentTB](https://github.com/TranslucentTB/TranslucentTB) | 21.1k | 🟡 help wanted | 2026-09-25 | [📘 guide](https://github.com/TranslucentTB/TranslucentTB/blob/HEAD/CONTRIBUTING.md) |
 | ["New page" settings not remembered](https://github.com/xournalpp/xournalpp/issues/1521) 💬 6 | [xournalpp/xournalpp](https://github.com/xournalpp/xournalpp) | 15.8k | 🟢 beginner | 2026-09-25 | [📘 guide](https://github.com/xournalpp/xournalpp/blob/HEAD/CONTRIBUTING.md) |
+| [TabView: Closing left-most tab throws exception when IsAddTabButtonVisible = false](https://github.com/microsoft/microsoft-ui-xaml/issues/3849) 💬 2 | [microsoft/microsoft-ui-xaml](https://github.com/microsoft/microsoft-ui-xaml) | 8.7k | 🟡 help wanted | 2026-09-25 | ✍️ CLA · [📘 guide](https://github.com/microsoft/microsoft-ui-xaml/blob/HEAD/CONTRIBUTING.md) |
 
-Showing the 200 most recently updated. See all 322 on the website.
+Showing the 200 most recently updated. See all 321 on the website.

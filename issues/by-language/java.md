@@ -1,10 +1,10 @@
 # Java issues
 
-**239** open issues (93 labeled for beginners) across **77** active Java projects.
+**240** open issues (93 labeled for beginners) across **77** active Java projects.
 
 [Java quickstart](../../languages/java.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/java.xml)
 
-> Updated automatically on **2026-12-06 15:18 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-07 00:12 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,7 +12,11 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [PurgeLogs accepts zero batchSize and silently deletes no logs on MySQL](https://github.com/kestra-io/kestra/issues/23492) 💬 4 | [kestra-io/kestra](https://github.com/kestra-io/kestra) | 30.5k | 🟢 beginner | 2026-12-06 | [📘 guide](https://github.com/kestra-io/kestra/blob/HEAD/.github/CONTRIBUTING.md) |
+| [Crash on startup on Android 6.0.1: NullPointerException "Attempt to read from null array" in MainActivity.onC…](https://github.com/TeamNewPipe/NewPipe/issues/13866) 💬 9 | [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe) | 41.2k | 🟢 beginner | 2026-12-06 | 📄 AI policy · [📘 guide](https://github.com/TeamNewPipe/NewPipe/blob/HEAD/.github/CONTRIBUTING.md) |
+| [Search filter UI - Add sorting and filtering to search](https://github.com/TeamNewPipe/NewPipe/issues/2251) 💬 30 | [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe) | 41.2k | 🟡 help wanted | 2026-12-06 | 📄 AI policy · [📘 guide](https://github.com/TeamNewPipe/NewPipe/blob/HEAD/.github/CONTRIBUTING.md) |
+| [Feature Request: Filename include channel name and date in Download Dialog](https://github.com/TeamNewPipe/NewPipe/issues/2282) 💬 10 | [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe) | 41.2k | 🟡 help wanted | 2026-12-06 | 📄 AI policy · [📘 guide](https://github.com/TeamNewPipe/NewPipe/blob/HEAD/.github/CONTRIBUTING.md) |
+| [YouTube Music link that redirects to another video ID fails with "UNPLAYABLE: This video is not available"](https://github.com/TeamNewPipe/NewPipe/issues/14096) | [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe) | 41.2k | 🟢 beginner | 2026-12-06 | 📄 AI policy · [📘 guide](https://github.com/TeamNewPipe/NewPipe/blob/HEAD/.github/CONTRIBUTING.md) |
+| [PurgeLogs accepts zero batchSize and silently deletes no logs on MySQL](https://github.com/kestra-io/kestra/issues/23492) 💬 7 | [kestra-io/kestra](https://github.com/kestra-io/kestra) | 30.5k | 🟢 beginner | 2026-12-06 | [📘 guide](https://github.com/kestra-io/kestra/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Create a lock device API call](https://github.com/termux/termux-api/issues/403) 💬 5 | [termux/termux-api](https://github.com/termux/termux-api) | 4.8k | 🟡 help wanted | 2026-12-06 |  |
 | [Zero downtime upgrade of keycloak](https://github.com/keycloak/keycloak/issues/14455) 💬 11 | [keycloak/keycloak](https://github.com/keycloak/keycloak) | 38.3k | 🟡 help wanted | 2026-12-05 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/keycloak/keycloak/blob/HEAD/CONTRIBUTING.md) |
 | [List pages show the wrong sort arrow after a refresh (Flows, Executions, Secrets)](https://github.com/kestra-io/kestra/issues/21118) 💬 17 | [kestra-io/kestra](https://github.com/kestra-io/kestra) | 30.5k | 🟢 beginner | 2026-12-05 | [📘 guide](https://github.com/kestra-io/kestra/blob/HEAD/.github/CONTRIBUTING.md) |
@@ -82,7 +86,6 @@
 | [Popup restores bad size](https://github.com/TeamNewPipe/NewPipe/issues/4296) 💬 11 | [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe) | 41.2k | 🟢 beginner | 2026-11-02 | 📄 AI policy · [📘 guide](https://github.com/TeamNewPipe/NewPipe/blob/HEAD/.github/CONTRIBUTING.md) |
 | [\[Bandcamp\] Mark paid songs and their albums](https://github.com/TeamNewPipe/NewPipe/issues/13668) 💬 3 | [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe) | 41.2k | 🟡 help wanted | 2026-11-02 | 📄 AI policy · [📘 guide](https://github.com/TeamNewPipe/NewPipe/blob/HEAD/.github/CONTRIBUTING.md) |
 | [CI: migrate Slack notifications to use new dedicated Slack app](https://github.com/camunda/camunda/issues/26564) 💬 1 | [camunda/camunda](https://github.com/camunda/camunda) | 4.4k | 🟢 beginner | 2026-11-02 | ✍️ CLA · [📘 guide](https://github.com/camunda/camunda/blob/HEAD/CONTRIBUTING.md) |
-| [Crash on startup on Android 6.0.1: NullPointerException "Attempt to read from null array" in MainActivity.onC…](https://github.com/TeamNewPipe/NewPipe/issues/13866) 💬 8 | [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe) | 41.2k | 🟢 beginner | 2026-11-01 | 📄 AI policy · [📘 guide](https://github.com/TeamNewPipe/NewPipe/blob/HEAD/.github/CONTRIBUTING.md) |
 | [De-javafy the Python Metrics API](https://github.com/apache/beam/issues/18597) 💬 1 | [apache/beam](https://github.com/apache/beam) | 8.7k | 🟢 beginner | 2026-11-01 | ✍️ CLA · [📘 guide](https://github.com/apache/beam/blob/HEAD/CONTRIBUTING.md) |
 | [startBeforeElement on AHSP inner element skips outputCollection initialization, causing NPE on job completion](https://github.com/camunda/camunda/issues/55243) 💬 7 | [camunda/camunda](https://github.com/camunda/camunda) | 4.4k | 🟢 beginner | 2026-11-01 | ✍️ CLA · [📘 guide](https://github.com/camunda/camunda/blob/HEAD/CONTRIBUTING.md) |
 | [Support HTTP Caching](https://github.com/netty/netty/issues/2646) 💬 9 | [netty/netty](https://github.com/netty/netty) | 35.1k | 🟡 help wanted | 2026-10-31 | ✍️ CLA · [📘 guide](https://github.com/netty/netty/blob/HEAD/CONTRIBUTING.md) |
@@ -209,8 +212,5 @@
 | [Ignore SET pkfield=excluded.pkfield in INSERT ON CONFLICT](https://github.com/crate/crate/issues/17834) 💬 3 | [crate/crate](https://github.com/crate/crate) | 4.5k | 🟡 help wanted | 2026-08-13 | ⚠️ AI restricted · ✍️ CLA · [📘 guide](https://github.com/crate/crate/blob/HEAD/CONTRIBUTING.rst) |
 | [Improve coverage reporting for partially covered expressions](https://github.com/tlaplus/tlaplus/issues/845) 💬 5 | [tlaplus/tlaplus](https://github.com/tlaplus/tlaplus) | 3.4k | 🟡 help wanted | 2026-08-13 | 🔏 DCO · [📘 guide](https://github.com/tlaplus/tlaplus/blob/HEAD/CONTRIBUTING.md) |
 | [Optimize jdk.internal.misc.Unsafe.storeStoreFence() into no-op on x86 platforms](https://github.com/eclipse-openj9/openj9/issues/19042) 💬 3 | [eclipse-openj9/openj9](https://github.com/eclipse-openj9/openj9) | 3.6k | 🟢 beginner | 2026-08-12 | 🤖 disclose AI use · ✍️ CLA · 🔏 DCO · [📘 guide](https://github.com/eclipse-openj9/openj9/blob/HEAD/CONTRIBUTING.md) |
-| [Should we use the new 'expectedVisitedNodes' estimator to speed up filtered vector search?](https://github.com/apache/lucene/issues/14845) 💬 8 | [apache/lucene](https://github.com/apache/lucene) | 3.6k | 🟢 beginner | 2026-08-09 | 🤖 disclose AI use · ✍️ CLA · [📘 guide](https://github.com/apache/lucene/blob/HEAD/CONTRIBUTING.md) |
-| [\[Bug\] \[SeaTunnel\] SeaTunnel streaming job status incorrect & task cannot be stopped from DolphinScheduler](https://github.com/apache/dolphinscheduler/issues/17786) 💬 14 | [apache/dolphinscheduler](https://github.com/apache/dolphinscheduler) | 14.6k | 🟡 help wanted | 2026-08-07 | [📘 guide](https://github.com/apache/dolphinscheduler/blob/HEAD/CONTRIBUTING.md) |
-| [When creating an input, have graylog show a note if the selected port is already in use](https://github.com/Graylog2/graylog2-server/issues/15953) 💬 5 | [Graylog2/graylog2-server](https://github.com/Graylog2/graylog2-server) | 8.2k | 🟢 beginner | 2026-08-06 | [📘 guide](https://github.com/Graylog2/graylog2-server/blob/HEAD/CONTRIBUTING.md) |
 
-Showing the 200 most recently updated. See all 239 on the website.
+Showing the 200 most recently updated. See all 240 on the website.
