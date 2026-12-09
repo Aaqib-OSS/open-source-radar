@@ -984,6 +984,25 @@
       }
 
       if (
+        event.key === "s" &&
+        !shortcuts.open &&
+        !document.activeElement?.isContentEditable &&
+        !["INPUT", "SELECT", "TEXTAREA"].includes(document.activeElement?.tagName)
+      ) {
+        // Same as pressing the card's "Save" button so aria-pressed and text stay in sync.
+        const card = [...list.children].find((item) => item.contains(document.activeElement));
+        const button = card?.querySelector(".save-issue");
+        if (button && !button.hidden) {
+          event.preventDefault();
+          button.click();
+          // Focus stays on the title link, so screen readers would miss the button's new state.
+          const on = button.getAttribute("aria-pressed") === "true";
+          const title = card.querySelector(".issue-title")?.textContent ?? "";
+          hideStatus.textContent = t(on ? "saved.announceOn" : "saved.announceOff", { title });
+        }
+      }
+
+      if (
         event.key === "r" &&
         !shortcuts.open &&
         !document.activeElement?.isContentEditable &&
