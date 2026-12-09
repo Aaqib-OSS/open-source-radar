@@ -1,8 +1,8 @@
 # Finance and Web3 issues
 
-**45** open issues (25 labeled for beginners) across **14** projects tagged with topics like `finance`, `fintech`, `blockchain`, `ethereum`, `crypto`, `cryptocurrenc`.
+**44** open issues (24 labeled for beginners) across **14** projects tagged with topics like `finance`, `fintech`, `blockchain`, `ethereum`, `crypto`, `cryptocurrenc`.
 
-> Updated automatically on **2026-12-08 06:33 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-09 03:29 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -11,7 +11,7 @@
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
 | [Navigator - a minimap for the entire dataset](https://github.com/tradingview/lightweight-charts/issues/2083) 💬 2 | [tradingview/lightweight-charts](https://github.com/tradingview/lightweight-charts) | 18.2k | 🟡 help wanted | 2026-12-08 | [📘 guide](https://github.com/tradingview/lightweight-charts/blob/HEAD/CONTRIBUTING.md) |
-| [Require/enforce test coverage in pull requests](https://github.com/PrivateBin/PrivateBin/issues/2167) 💬 1 | [PrivateBin/PrivateBin](https://github.com/PrivateBin/PrivateBin) | 8.8k | 🟢 beginner | 2026-12-07 | 🤖 disclose AI use · [📘 guide](https://github.com/PrivateBin/PrivateBin/blob/HEAD/.github/CONTRIBUTING.md) |
+| [Require/enforce test coverage in pull requests](https://github.com/PrivateBin/PrivateBin/issues/2167) 💬 2 | [PrivateBin/PrivateBin](https://github.com/PrivateBin/PrivateBin) | 8.8k | 🟢 beginner | 2026-12-08 | 🤖 disclose AI use · [📘 guide](https://github.com/PrivateBin/PrivateBin/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Bug: Reduce repr for checkoutInfo & checkoutLineInfo](https://github.com/saleor/saleor/issues/15123) 💬 9 | [saleor/saleor](https://github.com/saleor/saleor) | 23.6k | 🟢 beginner | 2026-11-30 | [📘 guide](https://github.com/saleor/saleor/blob/HEAD/CONTRIBUTING.md) |
 | [\[Bug\]: Enable Banking with "imagin / CaixaBank" bank linking fails on desktop but works on mobile browser](https://github.com/actualbudget/actual/issues/8326) 💬 9 | [actualbudget/actual](https://github.com/actualbudget/actual) | 30.8k | 🟡 help wanted | 2026-11-27 | 📄 AI policy · [📘 guide](https://github.com/actualbudget/actual/blob/HEAD/CONTRIBUTING.md) |
 | [Syncing archive node from era files](https://github.com/ethereum/go-ethereum/issues/35354) 💬 6 | [ethereum/go-ethereum](https://github.com/ethereum/go-ethereum) | 51.5k | 🟡 help wanted | 2026-11-24 | [📘 guide](https://github.com/ethereum/go-ethereum/blob/HEAD/.github/CONTRIBUTING.md) |
@@ -26,7 +26,6 @@
 | [\[Bug\]: Android tablet category select broken](https://github.com/actualbudget/actual/issues/6401) 💬 2 | [actualbudget/actual](https://github.com/actualbudget/actual) | 30.8k | 🟡 help wanted | 2026-10-14 | 📄 AI policy · [📘 guide](https://github.com/actualbudget/actual/blob/HEAD/CONTRIBUTING.md) |
 | [Proof-edit Samer Hassan episode transcription](https://github.com/life-itself/web3/issues/208) 💬 1 | [life-itself/web3](https://github.com/life-itself/web3) | 1.9k | 🟢 beginner | 2026-10-13 |  |
 | [\[RFC\] Define point-in-time universe contract and snapshot model](https://github.com/OpenByteInc/QuantDinger/issues/258) 💬 1 | [OpenByteInc/QuantDinger](https://github.com/OpenByteInc/QuantDinger) | 14.3k | 🟡 help wanted | 2026-10-09 | 🔏 DCO · [📘 guide](https://github.com/OpenByteInc/QuantDinger/blob/HEAD/CONTRIBUTING.md) |
-| [Adds Futures Fill Model](https://github.com/QuantConnect/Lean/issues/4605) 💬 2 | [QuantConnect/Lean](https://github.com/QuantConnect/Lean) | 22.9k | 🟢 beginner | 2026-10-06 | [📘 guide](https://github.com/QuantConnect/Lean/blob/HEAD/CONTRIBUTING.md) |
 | [\[Roadmap\] External signals and point-in-time strategy gates](https://github.com/OpenByteInc/QuantDinger/issues/256) | [OpenByteInc/QuantDinger](https://github.com/OpenByteInc/QuantDinger) | 14.3k | 🟡 help wanted | 2026-09-19 | 🔏 DCO · [📘 guide](https://github.com/OpenByteInc/QuantDinger/blob/HEAD/CONTRIBUTING.md) |
 | [\[RFC\] Specify multi-leg execution state machine and recovery matrix](https://github.com/OpenByteInc/QuantDinger/issues/260) | [OpenByteInc/QuantDinger](https://github.com/OpenByteInc/QuantDinger) | 14.3k | 🟡 help wanted | 2026-09-18 | 🔏 DCO · [📘 guide](https://github.com/OpenByteInc/QuantDinger/blob/HEAD/CONTRIBUTING.md) |
 | [\[RFC\] Define pair/spread identity and lifecycle contract](https://github.com/OpenByteInc/QuantDinger/issues/259) | [OpenByteInc/QuantDinger](https://github.com/OpenByteInc/QuantDinger) | 14.3k | 🟡 help wanted | 2026-09-18 | 🔏 DCO · [📘 guide](https://github.com/OpenByteInc/QuantDinger/blob/HEAD/CONTRIBUTING.md) |
