@@ -4,7 +4,7 @@
 
 [PowerShell quickstart](../../languages/powershell.md) · [RSS feed](https://tanbirramim.github.io/open-source-radar/feeds/powershell.xml)
 
-> Updated automatically on **2026-12-09 03:29 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-09 19:49 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://tanbirramim.github.io/open-source-radar/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,6 +12,7 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [qq-nt@9.9.33.260813: download failed](https://github.com/ScoopInstaller/Extras/issues/19602) 💬 2 | [ScoopInstaller/Extras](https://github.com/ScoopInstaller/Extras) | 2.2k | 🟡 help wanted | 2026-12-09 |  |
 | [\[Feature\] - Block Flash activation in Office documents - Microsoft Secure Score](https://github.com/SkipToTheEndpoint/OpenIntuneBaseline/issues/278) 💬 2 | [SkipToTheEndpoint/OpenIntuneBaseline](https://github.com/SkipToTheEndpoint/OpenIntuneBaseline) | 1.6k | 🟡 help wanted | 2026-12-09 |  |
 | [Proposal: Entra test for app registrations with wildcard or plain-http redirect URIs](https://github.com/maester365/maester/issues/2564) | [maester365/maester](https://github.com/maester365/maester) | 1.2k | 🟢 beginner | 2026-12-08 | [📘 guide](https://github.com/maester365/maester/blob/HEAD/.github/CONTRIBUTING.md) |
 | [CISA.MS.AAD.6.1 fails for verified subdomains that inherit the password policy of their root domain](https://github.com/maester365/maester/issues/2918) | [maester365/maester](https://github.com/maester365/maester) | 1.2k | 🟢 beginner | 2026-12-08 | [📘 guide](https://github.com/maester365/maester/blob/HEAD/.github/CONTRIBUTING.md) |
@@ -19,7 +20,6 @@
 | [Code the policy check behind Entra MS.AAD.8.3v1 which is currently a manual check](https://github.com/cisagov/ScubaGear/issues/2413) 💬 4 | [cisagov/ScubaGear](https://github.com/cisagov/ScubaGear) | 2.9k | 🟢 beginner | 2026-12-03 | 🤖 disclose AI use · [📘 guide](https://github.com/cisagov/ScubaGear/blob/HEAD/CONTRIBUTING.md) |
 | [Entra section 7 policies can produce inaccurate results if two privileged users have the same name](https://github.com/cisagov/ScubaGear/issues/2541) 💬 3 | [cisagov/ScubaGear](https://github.com/cisagov/ScubaGear) | 2.9k | 🟢 beginner | 2026-12-03 | 🤖 disclose AI use · [📘 guide](https://github.com/cisagov/ScubaGear/blob/HEAD/CONTRIBUTING.md) |
 | [ScubaGear does not check for the prevention of users from downloading malicious files](https://github.com/cisagov/ScubaGear/issues/1189) 💬 5 | [cisagov/ScubaGear](https://github.com/cisagov/ScubaGear) | 2.9k | 🟢 beginner | 2026-12-02 | 🤖 disclose AI use · [📘 guide](https://github.com/cisagov/ScubaGear/blob/HEAD/CONTRIBUTING.md) |
-| [qq-nt@9.9.33.260813: download failed](https://github.com/ScoopInstaller/Extras/issues/19602) 💬 1 | [ScoopInstaller/Extras](https://github.com/ScoopInstaller/Extras) | 2.2k | 🟡 help wanted | 2026-12-01 |  |
 | [q-dir@12.85: download failed](https://github.com/ScoopInstaller/Extras/issues/19461) 💬 5 | [ScoopInstaller/Extras](https://github.com/ScoopInstaller/Extras) | 2.2k | 🟡 help wanted | 2026-11-23 |  |
 | [pov-ray@3.7.0: download failed](https://github.com/ScoopInstaller/Extras/issues/19428) 💬 4 | [ScoopInstaller/Extras](https://github.com/ScoopInstaller/Extras) | 2.2k | 🟡 help wanted | 2026-11-20 |  |
 | [ida-free@8.4.240527: download failed](https://github.com/ScoopInstaller/Extras/issues/19346) 💬 1 | [ScoopInstaller/Extras](https://github.com/ScoopInstaller/Extras) | 2.2k | 🟡 help wanted | 2026-11-15 |  |
