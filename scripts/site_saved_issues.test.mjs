@@ -4,13 +4,14 @@ import { readFileSync } from "node:fs";
 import vm from "node:vm";
 
 const html = readFileSync(new URL("../site/index.html", import.meta.url), "utf8");
+const i18n = readFileSync(new URL("../site/assets/i18n.js", import.meta.url), "utf8");
 const app = readFileSync(new URL("../site/assets/app.js", import.meta.url), "utf8");
 
 function loadHelpers() {
   const block = app.match(/  const SAVED_KEY = [\s\S]*?\n  function siteStorage/)?.[0];
   assert.ok(block, "saved-issue helpers are present");
   const context = {};
-  vm.runInNewContext(`${block.replace(/\n  function siteStorage$/, "")}\nthis.loadSaved = loadSaved; this.saveSaved = saveSaved;`, context);
+  vm.runInNewContext(`${block.replace(/\n  function siteStorage$/, "")}\nthis.loadSaved = loadSaved; this.saveSaved = saveSaved; this.staleSaved = staleSaved;`, context);
   return context;
 }
 
@@ -57,4 +58,49 @@ test("each card has a toggle button and Signals can show saved issues", () => {
   assert.match(html, /<option value="saved" data-i18n="filters.saved">Saved issues<\/option>/);
   assert.match(app, /if \(signal === "saved"\) return savedIssues\.has\(issue\.url\);/);
   assert.match(app, /save\.setAttribute\("aria-pressed", String\(on\)\)/);
+});
+
+test("staleSaved returns saved URLs that are no longer in the listed issues", () => {
+  const { staleSaved } = loadHelpers();
+  const issues = [
+    { url: "https://github.com/a/one/issues/1" },
+    { url: "https://github.com/b/two/issues/2" },
+  ];
+  const saved = new Set([
+    "https://github.com/a/one/issues/1",
+    "https://github.com/c/three/issues/3",
+    "https://github.com/d/four/issues/4",
+  ]);
+  assert.deepEqual([...staleSaved(saved, issues)], [
+    "https://github.com/c/three/issues/3",
+    "https://github.com/d/four/issues/4",
+  ]);
+  assert.deepEqual([...staleSaved(new Set(["https://github.com/a/one/issues/1"]), issues)], []);
+  assert.deepEqual([...staleSaved(new Set(), issues)], []);
+  assert.deepEqual([...staleSaved(null, issues)], []);
+  assert.deepEqual([...staleSaved(saved, [])], [...saved]);
+});
+
+test("saved-unlisted notice and forget button are wired up", () => {
+  assert.match(html, /id="saved-unlisted" hidden/);
+  assert.match(html, /id="saved-unlisted-forget" data-i18n="saved\.forget"/);
+  assert.match(app, /values\.signal === "saved" \? staleSaved\(savedIssues, data\.issues\) : \[\]/);
+  assert.match(app, /t\("saved\.unlisted", \{ n: staleUrls\.length \}\)/);
+  assert.match(app, /getElementById\("saved-unlisted-forget"\)\.addEventListener\("click"/);
+});
+
+test("Forget them keeps focus on the results and announces the count", () => {
+  const handler = app.match(/getElementById\("saved-unlisted-forget"\)\.addEventListener\("click", \(\) => \{[\s\S]*?\n  \}\);/)?.[0];
+  assert.ok(handler, "forget handler is present");
+  assert.match(handler, /savedIssues = new Set\(/, "replaces the set like the card toggle does");
+  assert.match(handler, /getElementById\("results"\)\.focus\(\)/);
+  assert.match(handler, /hideStatus\.textContent = t\("saved\.forgotten", \{ n: stale\.size \}\)/);
+});
+
+test("every locale translates the notice, the button and the announcement", () => {
+  const locales = [...i18n.matchAll(/\n    ([a-z]{2}): \{/g)].length;
+  assert.ok(locales >= 17);
+  for (const key of ["unlisted", "forget", "forgotten"]) {
+    assert.equal([...i18n.matchAll(new RegExp(`"saved\\.${key}": `, "g"))].length, locales, key);
+  }
 });
