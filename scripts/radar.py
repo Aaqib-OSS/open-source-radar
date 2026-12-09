@@ -2082,6 +2082,7 @@ def render_stats_page(repositories: dict[str, Any], issues: list[dict[str, Any]]
         "still open today, so they say how long the current ones have waited, not how fast issues get picked up. "
         "Merge numbers cover the last 100 PRs at most, from authors who are not owners, members or collaborators. "
         'The same numbers are in <a href="stats.json">stats.json</a> if you want to chart or quote them.</p>',
+        f'    <p class="muted">{radar_star_link()}</p>',
         "  </main>",
         *AGE_HINT_SCRIPT,
         "</body>",
@@ -2295,7 +2296,7 @@ def render_stats_archive() -> dict[str, str]:
             page.append("    </table></div>")
         page += [
             f'    <p class="muted">Raw numbers: <a href="https://github.com/TanbirRamim/open-source-radar/blob/main/'
-            f'data/stats/{month}.json">data/stats/{month}.json</a>.</p>',
+            f'data/stats/{month}.json">data/stats/{month}.json</a> · {radar_star_link()}</p>',
             "  </main>",
             "</body>",
             "</html>",
