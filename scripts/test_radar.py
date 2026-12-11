@@ -2462,7 +2462,32 @@ class FeedTtlScheduleTests(unittest.TestCase):
         self.assertEqual(radar.FEED_TTL_MINUTES % 60, 0)
 
 
-class FeedIndexStaleNoteTests(unittest.TestCase):
+class StaleScriptHarness:
+    """Runs the shared stale-check page script in node against a fake page and clock."""
+
+    def stale_script(self, index_html: str) -> str:
+        match = re.search(r'<script id="stale-check">(.*?)</script>', index_html, re.DOTALL)
+        self.assertIsNotNone(match, "the stale check script is missing from the page")
+        return match.group(1)
+
+    def run_stale_script(self, index_html: str, now_ms: int) -> list[str]:
+        """Run the page script in node with a fake page and a browser clock set to now_ms."""
+        script = self.stale_script(index_html)
+        main = index_html.split("<main", 1)[1]
+        datetime_attr = re.search(r'<time datetime="([^"]*)"', main).group(1)
+        harness = (
+            "const added = [];"
+            f"const time = {{ getAttribute: () => {json.dumps(datetime_attr)}, "
+            "parentNode: { append: (...parts) => added.push(...parts.map((part) => part.textContent || part)) } };"
+            "const document = { querySelector: () => time, createElement: () => ({}) };"
+            f"Date = {{ parse: Date.parse, now: () => {now_ms} }};"
+            f"{script}\nconsole.log(JSON.stringify(added));"
+        )
+        result = subprocess.run(["node", "-e", harness], capture_output=True, text=True, check=True)
+        return json.loads(result.stdout)
+
+
+class FeedIndexStaleNoteTests(StaleScriptHarness, unittest.TestCase):
     """The feed index is static, so a script in the page compares its build time with the browser's now."""
 
     GENERATED_AT = "2026-10-04T12:00:00+00:00"
@@ -2477,26 +2502,6 @@ class FeedIndexStaleNoteTests(unittest.TestCase):
                 return (Path(tmp) / "site" / "feeds" / "index.html").read_text(encoding="utf-8")
             finally:
                 radar.ROOT = original_root
-
-    def stale_script(self, index_html: str) -> str:
-        match = re.search(r'<script id="stale-check">(.*?)</script>', index_html, re.DOTALL)
-        self.assertIsNotNone(match, "the stale check script is missing from the feed index")
-        return match.group(1)
-
-    def run_stale_script(self, index_html: str, now_ms: int) -> list[str]:
-        """Run the page script in node with a fake page and a browser clock set to now_ms."""
-        script = self.stale_script(index_html)
-        datetime_attr = re.search(r'<time datetime="([^"]*)"', index_html).group(1)
-        harness = (
-            "const added = [];"
-            f"const time = {{ getAttribute: () => {json.dumps(datetime_attr)}, "
-            "parentNode: { append: (...parts) => added.push(...parts.map((part) => part.textContent || part)) } };"
-            "const document = { querySelector: () => time, createElement: () => ({}) };"
-            f"Date = {{ parse: Date.parse, now: () => {now_ms} }};"
-            f"{script}\nconsole.log(JSON.stringify(added));"
-        )
-        result = subprocess.run(["node", "-e", harness], capture_output=True, text=True, check=True)
-        return json.loads(result.stdout)
 
     def generated_ms(self) -> int:
         return int(dt.datetime.fromisoformat(self.GENERATED_AT).timestamp() * 1000)
@@ -3740,6 +3745,51 @@ class BeginnerHubTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp, patch.object(radar, "ROOT", Path(tmp)):
             radar.render_beginner_hub({}, {}, {}, [], "2026-11-08T10:00:00Z")
             self.assertFalse((Path(tmp) / "site" / "beginner" / "index.html").exists())
+
+
+class BeginnerStaleNoteTests(StaleScriptHarness, unittest.TestCase):
+    """Beginner pages and the hub reuse the feed index's stale check, so they warn at the same age."""
+
+    GENERATED_AT = "2026-10-04T12:00:00+00:00"
+    DAY_MS = 24 * 60 * 60 * 1000
+
+    def render_pages(self):
+        issue = {
+            "repo": "a/b",
+            "level": "beginner",
+            "created": "2026-10-03",
+            "title": "Fix it",
+            "url": "https://github.com/a/b/issues/1",
+        }
+        with tempfile.TemporaryDirectory() as tmp, patch.object(radar, "ROOT", Path(tmp)):
+            radar._write_beginner_page("beginner/go/", "Go", [issue], None, None, self.GENERATED_AT)
+            radar.render_beginner_hub(
+                {"go": "Go"}, {}, {"a/b": {"language": "Go", "buckets": []}}, [issue], self.GENERATED_AT
+            )
+            return {
+                name: (Path(tmp) / "site" / path).read_text(encoding="utf-8")
+                for name, path in (("page", "beginner/go/index.html"), ("hub", "beginner/index.html"))
+            }
+
+    def test_pages_use_the_shared_script_and_updated_comes_first(self):
+        shared = "\n".join(radar.STALE_NOTE_SCRIPT[1:-1])
+        for name, page in self.render_pages().items():
+            with self.subTest(page=name):
+                self.assertEqual(page.count('<script id="stale-check">'), 1)
+                self.assertIn(shared, page)
+                main = page.split("<main", 1)[1]
+                first_time = re.search(r'<time datetime="([^"]*)"', main)
+                self.assertEqual(first_time.group(1), self.GENERATED_AT, "Updated must be the first time in main")
+
+    @unittest.skipUnless(shutil.which("node"), "node is needed to run the page script")
+    def test_warning_only_after_two_days(self):
+        built = int(dt.datetime.fromisoformat(self.GENERATED_AT).timestamp() * 1000)
+        limit = radar.STALE_AFTER_DAYS * self.DAY_MS
+        for name, page in self.render_pages().items():
+            with self.subTest(page=name):
+                self.assertEqual(self.run_stale_script(page, built), [])
+                self.assertEqual(self.run_stale_script(page, built + limit), [])
+                self.assertEqual(self.run_stale_script(page, built + limit + 1), [" ", radar.STALE_NOTE])
 
 
 class LanguagePageTests(unittest.TestCase):
