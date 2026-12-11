@@ -18,7 +18,7 @@ function loadI18n(
   };
   page.select = select;
   page.reloads = 0;
-  const documentElement = {};
+  const documentElement = page.documentElement ?? { dataset: {} };
   page.documentElement = documentElement;
   const context = {
     window: {},
@@ -373,6 +373,27 @@ test("a fully translated page keeps its locale", () => {
 
   assert.equal(page.documentElement.lang, "de");
   assert.equal(nudge.innerHTML, messages.de["starNudge.firstPr"]);
+});
+
+test("a fragment uses the stored locale and leaves the page language intact", () => {
+  const link = { dataset: { i18n: "footer.releases" } };
+  const page = { elements: [link], documentElement: { lang: "en", dataset: { i18nFragments: "" } } };
+  const { messages } = loadI18n("vi", { language: "en" }, undefined, page);
+
+  assert.notEqual(messages.vi["footer.releases"], messages.en["footer.releases"]);
+  assert.equal(link.textContent, messages.vi["footer.releases"]);
+  assert.equal(link.lang, "vi");
+  assert.equal(page.documentElement.lang, "en");
+});
+
+test("an English fragment page gets no lang attributes on its links", () => {
+  const link = { dataset: { i18n: "footer.releases" } };
+  const page = { elements: [link], documentElement: { lang: "en", dataset: { i18nFragments: "" } } };
+  const { messages } = loadI18n("en", { language: "en" }, undefined, page);
+
+  assert.equal(link.textContent, messages.en["footer.releases"]);
+  assert.equal(link.lang, undefined);
+  assert.equal(page.documentElement.lang, "en");
 });
 
 test("footer translate link lands on the guide's translation progress heading", () => {
