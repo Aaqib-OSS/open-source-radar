@@ -2,6 +2,8 @@
 
 # Open Source Radar
 
+Read this in: [हिंदी](README.hi.md)
+
 **Find an open source issue you can start today, and learn how to turn it into a merged pull request.**
 
 Open, unclaimed, newcomer-friendly issues from active open source projects, sorted by language and topic and refreshed every 12 hours, plus a complete, practical contribution guide.
@@ -321,6 +323,7 @@ Maintainers are people with limited time. When you use this list:
 - [@haitsoumen007](https://github.com/haitsoumen007): Ukrainian guide, chapter 1 ([#809](https://github.com/TanbirRamim/open-source-radar/pull/809)); Serbian guide, chapters 2 and 3 ([#813](https://github.com/TanbirRamim/open-source-radar/pull/813), [#817](https://github.com/TanbirRamim/open-source-radar/pull/817))
 - [@EngAbdalrhman](https://github.com/EngAbdalrhman): Arabic guide, chapter 6 ([#812](https://github.com/TanbirRamim/open-source-radar/pull/812))
 - [@luxiaoyu070](https://github.com/luxiaoyu070): translated release notes links on the beginner pages ([#834](https://github.com/TanbirRamim/open-source-radar/pull/834))
+- [@YJuDeAd](https://github.com/YJuDeAd): the Hindi README ([#835](https://github.com/TanbirRamim/open-source-radar/pull/835))
 
 If you found your first issue here, starring the repository helps other newcomers find it too.
 
