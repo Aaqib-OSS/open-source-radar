@@ -3232,7 +3232,7 @@
       ".github/PULL_REQUEST_TEMPLATE.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-10-27T10:44:08+00:00"
+    "scanned_at": "2026-12-18T21:50:59+00:00"
   },
   "GaloisInc/crucible": {
     "ai": "none",
@@ -4882,7 +4882,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-10-27T21:28:56+00:00"
+    "scanned_at": "2026-12-18T21:50:59+00:00"
   },
   "LWJGL/lwjgl3": {
     "ai": "none",
@@ -8107,7 +8107,7 @@
       ".github/pull_request_template.md",
       "docs/CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-10-13T12:55:25+00:00"
+    "scanned_at": "2026-12-18T21:50:59+00:00"
   },
   "Starmel/OpenSuperWhisper": {
     "ai": "none",
@@ -20771,7 +20771,7 @@
       ".github/CONTRIBUTING.md",
       ".github/PULL_REQUEST_TEMPLATE.md"
     ],
-    "scanned_at": "2026-10-12T13:36:31+00:00"
+    "scanned_at": "2026-12-18T21:50:59+00:00"
   },
   "github/gh-ost": {
     "ai": "none",
@@ -26507,7 +26507,7 @@
     "cla": false,
     "dco": false,
     "files": [],
-    "scanned_at": "2026-12-09T19:42:10+00:00"
+    "scanned_at": "2026-12-18T21:50:59+00:00"
   },
   "linearmouse/linearmouse": {
     "ai": "none",
@@ -29466,7 +29466,7 @@
       ".github/CONTRIBUTING.md",
       "AGENTS.md"
     ],
-    "scanned_at": "2026-12-02T04:23:13+00:00"
+    "scanned_at": "2026-12-18T21:50:59+00:00"
   },
   "mpv-android/mpv-android": {
     "ai": "none",
@@ -34743,10 +34743,8 @@
     "ai_file": null,
     "cla": false,
     "dco": false,
-    "files": [
-      ".github/pull_request_template.md"
-    ],
-    "scanned_at": "2026-10-23T10:41:06+00:00"
+    "files": [],
+    "scanned_at": "2026-12-18T21:51:00+00:00"
   },
   "reactor/reactor-netty": {
     "ai": "none",
@@ -35894,7 +35892,7 @@
       ".github/pull_request_template.md",
       "AGENTS.md"
     ],
-    "scanned_at": "2026-12-06T15:11:49+00:00"
+    "scanned_at": "2026-12-18T21:51:00+00:00"
   },
   "rust-lang/rustup": {
     "ai": "policy",
@@ -36807,7 +36805,7 @@
       ".github/pull_request_template.md",
       "AGENTS.md"
     ],
-    "scanned_at": "2026-11-15T13:23:56+00:00"
+    "scanned_at": "2026-12-18T21:51:00+00:00"
   },
   "serverpod/serverpod": {
     "ai": "none",
@@ -43365,7 +43363,7 @@
       "AI_POLICY.md",
       "CONTRIBUTING.md"
     ],
-    "scanned_at": "2026-11-26T16:03:10+00:00"
+    "scanned_at": "2026-12-18T21:51:00+00:00"
   },
   "zelikos/davincibox": {
     "ai": "none",
