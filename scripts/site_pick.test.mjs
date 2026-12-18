@@ -226,3 +226,23 @@ test("the Sort menu offers Best match and every locale labels it", () => {
   const locales = [...i18n.matchAll(/\n    ([a-z]{2}): \{/g)].length;
   assert.equal([...i18n.matchAll(/"filters\.best": "/g)].length, locales);
 });
+
+test("a small project gets the small-project chip and a big one doesn't", () => {
+  const small = signals(issue(), repo({ stars: 500 }), NOW);
+  const big = signals(issue(), repo({ stars: 5000 }), NOW);
+  assert.ok(keys(small).includes("pick.small"));
+  assert.equal(small.find((s) => s.key === "pick.small")?.tone, "neutral");
+  assert.ok(!keys(big).includes("pick.small"));
+  assert.ok(!keys(signals(issue(), repo(), NOW)).includes("pick.small"), "no star count, no chip");
+  // Same cut-off as the "Smaller projects" filter: 999 is small, 1,000 is not.
+  assert.ok(keys(signals(issue(), repo({ stars: 999 }), NOW)).includes("pick.small"));
+  assert.ok(!keys(signals(issue(), repo({ stars: 1000 }), NOW)).includes("pick.small"));
+});
+
+test("every locale labels the small-project chip", () => {
+  const i18n = readFileSync(new URL("../site/assets/i18n.js", import.meta.url), "utf8");
+  const locales = [...i18n.matchAll(/\n    ([a-z]{2}): \{/g)].length;
+  assert.equal([...i18n.matchAll(/"pick\.small": "/g)].length, locales);
+  // Every chip lives under pick.*, so the label sits with its neighbours.
+  assert.ok(!i18n.includes('"signal.'));
+});

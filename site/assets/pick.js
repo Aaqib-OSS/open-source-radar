@@ -63,6 +63,7 @@
     if (health?.kind === "stalls") out.push({ key: "pick.stalls", tone: "warn", values: {} });
     // Neutral goes last: the start list clips overflow, and a warning matters more than a label.
     if (isDocsIssue(issue)) out.push({ key: "pick.docs", tone: "neutral", values: {} });
+    if (smallProject(repo)) out.push({ key: "pick.small", tone: "neutral", values: {} });
     return out;
   }
 

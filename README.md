@@ -344,6 +344,7 @@ Maintainers are people with limited time. When you use this list:
 - [@laozhej](https://github.com/laozhej): Arabic glossary ([#934](https://github.com/TanbirRamim/open-source-radar/pull/934)), Serbian chapter 5 ([#935](https://github.com/TanbirRamim/open-source-radar/pull/935))
 - [@RaunakTiwari798](https://github.com/RaunakTiwari798): the Spanish FAQ answers on syncing a fork and squashing commits ([#950](https://github.com/TanbirRamim/open-source-radar/pull/950))
 - [@mahdi-taghi](https://github.com/mahdi-taghi): stale English chapter links caught anywhere in a translated chapter ([#951](https://github.com/TanbirRamim/open-source-radar/pull/951))
+- [@72umesh](https://github.com/72umesh): a small-project chip on issue cards ([#954](https://github.com/TanbirRamim/open-source-radar/pull/954))
 
 If you found your first issue here, starring the repository helps other newcomers find it too.
 
