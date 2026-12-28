@@ -121,13 +121,15 @@ The [data pipeline](scripts/radar.py) is a single Python script with no dependen
    - one star range per run (200 to 499, then 500 to 1,999, then 2,000 to 9,999, then 10,000 and up), most recently updated first, so projects outside the top of each language get a turn
 2. **Remembers what it found.** A project with listable issues (beginner or help wanted) stays on the list for 14 days while it keeps pushing commits, even when no search turns it up again, so the list builds up instead of starting over each run. A project where nothing was available sits out for 3 days, unless it posts a new beginner issue. A run checks at most 2,600 projects to stay inside GitHub's API limits, and keeps 30% of that for new projects and re-checks, which take turns so none waits long.
 3. **Collects issues** carrying common newcomer labels (`good first issue`, `help wanted`, `beginner`, `easy`, `E-easy`, `up-for-grabs` and variants) through the GraphQL API.
-4. **Drops issues that are not available:** assigned, locked, opened by a bot, linked to an open or merged pull request, claimed in a comment in the last 21 days, or not updated in 180 days. It also leaves out issues that aren't tasks you can pick up:
+4. **Drops issues that are not available:** assigned, locked, opened by a bot, linked to an open or merged pull request, with a claim or its confirmation in the latest human comment (within 21 days, among the last two fetched comments), or not updated in 180 days. It also leaves out issues that aren't tasks you can pick up:
    - issues labeled in progress, blocked, on hold, waiting for feedback or a decision, won't fix, invalid or duplicate
    - trackers and epics
    - issues titled `[Question]`, `[Help]`, `[Support]` or `[Discussion]`, or labeled as support requests, unless they also have a bug, feature, docs or other work label
    - issues from projects that describe themselves as legacy or deprecated
 5. **Scans contribution files** (`CONTRIBUTING.md`, `AI_POLICY.md`, `AGENTS.md`, pull request templates) for AI policies, CLA and DCO requirements, weekly.
 6. **Renders** the Markdown pages in [`issues/`](issues/README.md) and the JSON behind the website.
+
+The five start picks on the website are more cautious than the main list: they skip any detected claim in the last 21 days and any issue whose fetched comments do not cover that window. A later human reply can clear a claim for the main list but not for the start picks. Each pick has a different repository owner.
 
 Thresholds, the newcomer labels and excluded projects live in [`scripts/config.toml`](scripts/config.toml). The claim phrases and the not-a-task rules are in [`scripts/radar.py`](scripts/radar.py). The badges are detected automatically and can be wrong, so always read the project's own contributing guide. If you spot a mistake, [open an issue](https://github.com/TanbirRamim/open-source-radar/issues/new/choose).
 
@@ -387,7 +389,7 @@ Thank you to everyone who has made the radar better:
 - [@theworker02](https://github.com/theworker02): how to write an issue a newcomer can finish, for maintainers ([#1058](https://github.com/TanbirRamim/open-source-radar/pull/1058))
 - [@xingyueweiwei](https://github.com/xingyueweiwei): the "Is this issue ready for a newcomer?" check on the badge page ([#1061](https://github.com/TanbirRamim/open-source-radar/pull/1061))
 - [@shivam6392](https://github.com/shivam6392): "More filters" no longer counts the sort, so a sorted link doesn't look filtered ([#1068](https://github.com/TanbirRamim/open-source-radar/pull/1068))
-- [@Murtuza-Chawala](https://github.com/Murtuza-Chawala): tests for the repository checks on projects found through new issues ([#1071](https://github.com/TanbirRamim/open-source-radar/pull/1071))
+- [@Murtuza-Chawala](https://github.com/Murtuza-Chawala): tests for the repository checks on projects found through new issues ([#1071](https://github.com/TanbirRamim/open-source-radar/pull/1071)); start picks that skip recently claimed issues and keep one pick per owner ([#1074](https://github.com/TanbirRamim/open-source-radar/pull/1074))
 - [@rrtka](https://github.com/rrtka): a test that flags translated FAQs falling behind the English one ([#1070](https://github.com/TanbirRamim/open-source-radar/pull/1070)); the Polish translation of guide chapter 9 ([#1072](https://github.com/TanbirRamim/open-source-radar/pull/1072)); the Serbian translation of guide chapter 7 ([#1073](https://github.com/TanbirRamim/open-source-radar/pull/1073))
 
 Your name goes here with your first merged pull request.
