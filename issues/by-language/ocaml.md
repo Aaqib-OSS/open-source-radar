@@ -1,10 +1,10 @@
 # OCaml issues
 
-**27** open issues (23 labeled for beginners) across **8** active OCaml projects.
+**28** open issues (23 labeled for beginners) across **9** active OCaml projects.
 
 [OCaml quickstart](../../languages/ocaml.md) · [RSS feed](https://radar.tanbirramim.com/feeds/ocaml.xml)
 
-> Updated automatically on **2026-12-27 22:25 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-28 15:25 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://radar.tanbirramim.com/). New here? Start with the [guide](../../guide/README.md).
 
@@ -34,6 +34,7 @@
 | [Thread analysis crashes with musl](https://github.com/goblint/analyzer/issues/825) 💬 1 | [goblint/analyzer](https://github.com/goblint/analyzer) | 261 | 🟢 beginner | 2026-08-07 |  |
 | [Fix regression tests with fortify source](https://github.com/goblint/analyzer/issues/706) 💬 1 | [goblint/analyzer](https://github.com/goblint/analyzer) | 261 | 🟢 beginner | 2026-08-07 |  |
 | [Split should handle window modalities](https://github.com/gwaithimirdain/narya/issues/130) | [gwaithimirdain/narya](https://github.com/gwaithimirdain/narya) | 341 | 🟢 beginner | 2026-07-22 | [📘 guide](https://github.com/gwaithimirdain/narya/blob/HEAD/CONTRIBUTING.md) |
+| [Umbrella: missing-property burn-down (185 standard properties)](https://github.com/davesnx/styled-ppx/issues/588) | [davesnx/styled-ppx](https://github.com/davesnx/styled-ppx) | 414 | 🟡 help wanted | 2026-07-21 | [📘 guide](https://github.com/davesnx/styled-ppx/blob/HEAD/CONTRIBUTING.md) |
 | [Race Reporting: Employ Dominance Elimination](https://github.com/goblint/analyzer/issues/2074) | [goblint/analyzer](https://github.com/goblint/analyzer) | 261 | 🟢 beginner | 2026-07-16 |  |
 | ["show preprocessed file" doesn't work with esy](https://github.com/ocamllabs/vscode-ocaml-platform/issues/728) 💬 2 | [ocamllabs/vscode-ocaml-platform](https://github.com/ocamllabs/vscode-ocaml-platform) | 387 | 🟡 help wanted | 2026-07-11 | [📘 guide](https://github.com/ocamllabs/vscode-ocaml-platform/blob/HEAD/CONTRIBUTING.md) |
 | [Running code more easily](https://github.com/ocamllabs/vscode-ocaml-platform/issues/820) 💬 2 | [ocamllabs/vscode-ocaml-platform](https://github.com/ocamllabs/vscode-ocaml-platform) | 387 | 🟡 help wanted | 2026-07-11 | [📘 guide](https://github.com/ocamllabs/vscode-ocaml-platform/blob/HEAD/CONTRIBUTING.md) |

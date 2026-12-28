@@ -4,7 +4,7 @@
 
 [Gleam quickstart](../../languages/gleam.md) · [RSS feed](https://radar.tanbirramim.com/feeds/gleam.xml)
 
-> Updated automatically on **2026-12-27 22:25 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-28 15:25 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://radar.tanbirramim.com/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,4 +12,4 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [On JavaScript, string.replace \\r splits \\r\\n graphemes](https://github.com/gleam-lang/stdlib/issues/584) 💬 9 | [gleam-lang/stdlib](https://github.com/gleam-lang/stdlib) | 717 | 🟡 help wanted | 2026-11-25 |  |
+| [On JavaScript, string.replace \\r splits \\r\\n graphemes](https://github.com/gleam-lang/stdlib/issues/584) 💬 9 | [gleam-lang/stdlib](https://github.com/gleam-lang/stdlib) | 718 | 🟡 help wanted | 2026-11-25 |  |

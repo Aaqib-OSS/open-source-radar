@@ -1,10 +1,10 @@
 # Ruby issues
 
-**83** open issues (49 labeled for beginners) across **27** active Ruby projects.
+**83** open issues (49 labeled for beginners) across **28** active Ruby projects.
 
 [Ruby quickstart](../../languages/ruby.md) · [RSS feed](https://radar.tanbirramim.com/feeds/ruby.xml)
 
-> Updated automatically on **2026-12-27 22:25 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-28 15:25 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://radar.tanbirramim.com/). New here? Start with the [guide](../../guide/README.md).
 
@@ -13,6 +13,7 @@
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
 | [Bug: case_contacts_reminder mailer preview shows the court report email](https://github.com/rubyforgood/casa/issues/7574) | [rubyforgood/casa](https://github.com/rubyforgood/casa) | 387 | 🟡 help wanted | 2026-12-27 | [📘 guide](https://github.com/rubyforgood/casa/blob/HEAD/CONTRIBUTING.md) |
+| [Tests of out_s3 pass even if the plugin does not upload anything](https://github.com/fluent/fluent-plugin-s3/issues/500) | [fluent/fluent-plugin-s3](https://github.com/fluent/fluent-plugin-s3) | 322 | 🟢 beginner | 2026-12-27 |  |
 | [Gollum docs not hosted by Gollum](https://github.com/gollum/gollum/issues/1599) 💬 21 | [gollum/gollum](https://github.com/gollum/gollum) | 14.4k | 🟡 help wanted | 2026-12-26 | [📘 guide](https://github.com/gollum/gollum/blob/HEAD/CONTRIBUTING.md) |
 | [Faraday Adapter Parallel Requests On Multiple Domains / Connections](https://github.com/lostisland/faraday/issues/805) 💬 6 | [lostisland/faraday](https://github.com/lostisland/faraday) | 6k | 🟡 help wanted | 2026-12-22 | 📄 AI policy · [📘 guide](https://github.com/lostisland/faraday/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Please revisit the comma separated header collapsing decision.](https://github.com/lostisland/faraday/issues/1120) 💬 6 | [lostisland/faraday](https://github.com/lostisland/faraday) | 6k | 🟡 help wanted | 2026-12-22 | 📄 AI policy · [📘 guide](https://github.com/lostisland/faraday/blob/HEAD/.github/CONTRIBUTING.md) |
@@ -65,7 +66,6 @@
 | [Convert Campaign overview page to React](https://github.com/WikiEducationFoundation/WikiEduDashboard/issues/1756) 💬 2 | [WikiEducationFoundation/WikiEduDashboard](https://github.com/WikiEducationFoundation/WikiEduDashboard) | 437 | 🟡 help wanted | 2026-10-12 | 📄 AI policy · [📘 guide](https://github.com/WikiEducationFoundation/WikiEduDashboard/blob/HEAD/CONTRIBUTING.md) |
 | [Thread::Backtrace::Location#label for top-level blocks includes filename instead of &lt;main&gt;](https://github.com/jruby/jruby/issues/5166) 💬 5 | [jruby/jruby](https://github.com/jruby/jruby) | 3.9k | 🟢 beginner | 2026-10-10 | ⚠️ AI restricted · [📘 guide](https://github.com/jruby/jruby/blob/HEAD/CONTRIBUTING.md) |
 | [Canceling comment edit triggers a JS exception and doesn't cancel](https://github.com/lobsters/lobsters/issues/2215) 💬 2 | [lobsters/lobsters](https://github.com/lobsters/lobsters) | 4.9k | 🟢 beginner | 2026-10-05 | ⚠️ AI restricted · [📘 guide](https://github.com/lobsters/lobsters/blob/HEAD/CONTRIBUTING.md) |
-| [Test, improve and document the dev data population script](https://github.com/WikiEducationFoundation/WikiEduDashboard/issues/1468) 💬 36 | [WikiEducationFoundation/WikiEduDashboard](https://github.com/WikiEducationFoundation/WikiEduDashboard) | 437 | 🟢 beginner | 2026-10-05 | 📄 AI policy · [📘 guide](https://github.com/WikiEducationFoundation/WikiEduDashboard/blob/HEAD/CONTRIBUTING.md) |
 | [Mark actions as destructive](https://github.com/avo-hq/avo/issues/2082) 💬 1 | [avo-hq/avo](https://github.com/avo-hq/avo) | 1.8k | 🟡 help wanted | 2026-09-28 | 🤖 disclose AI use · ✍️ CLA |
 | [Add support for Salam](https://github.com/github-linguist/linguist/issues/8206) 💬 3 | [github-linguist/linguist](https://github.com/github-linguist/linguist) | 13.9k | 🟢 beginner | 2026-09-25 | [📘 guide](https://github.com/github-linguist/linguist/blob/HEAD/CONTRIBUTING.md) |
 | [Normalize and provide automatic metadata for arXiv links](https://github.com/lobsters/lobsters/issues/1165) 💬 5 | [lobsters/lobsters](https://github.com/lobsters/lobsters) | 4.9k | 🟢 beginner | 2026-09-18 | ⚠️ AI restricted · [📘 guide](https://github.com/lobsters/lobsters/blob/HEAD/CONTRIBUTING.md) |
