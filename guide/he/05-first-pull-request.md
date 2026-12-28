@@ -91,7 +91,7 @@ Fixes #1234
 - שורה ראשונה: סיכום קצר, לעיתים קרובות עם תחילית של האזור או סוג לפי [Conventional Commits](https://www.conventionalcommits.org) כמו `fix:` או `docs:`.
 - גוף ההודעה: מה היה לא תקין ולמה השינוי הזה מתקן את זה.
 - `Fixes #1234` סוגר את ה-issue אוטומטית כשה-PR עובר merge.
-- אם הפרויקט דורש חתימת DCO, השתמשו ב-`git commit -s` ([פרק 6](../06-rules-before-you-start.md), באנגלית).
+- אם הפרויקט דורש חתימת DCO, השתמשו ב-`git commit -s` ([פרק 6](06-rules-before-you-start.md)).
 
 ## 9. דחפו ופתחו את ה-pull request
 
@@ -136,4 +136,5 @@ git push --force-with-lease
 - [ ] הודעת ה-commit עוקבת אחר מוסכמות הפרויקט ומקשרת ל-issue.
 - [ ] מילאתי את תבנית ה-PR.
 
-הפרק הבא: [כללים לבדוק לפני שמתחילים](../06-rules-before-you-start.md) (באנגלית)
+הפרק הבא: [כללים לבדוק לפני שמתחילים](06-rules-before-you-start.md)
+
