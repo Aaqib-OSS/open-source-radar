@@ -1,10 +1,10 @@
 # Vue issues
 
-**19** open issues (12 labeled for beginners) across **7** active Vue projects.
+**30** open issues (12 labeled for beginners) across **8** active Vue projects.
 
 [Vue quickstart](../../languages/vue.md) · [RSS feed](https://radar.tanbirramim.com/feeds/vue.xml)
 
-> Updated automatically on **2026-12-29 14:33 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-29 23:49 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://radar.tanbirramim.com/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,9 +12,20 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [【建议】头像裁剪组件传宽高裁剪不同尺寸的图片](https://github.com/umicro/uView/issues/232) | [umicro/uView](https://github.com/umicro/uView) | 4.2k | 🟡 help wanted | 2026-12-27 |  |
+| [建议tabs增加badge组件的overflow-count参数](https://github.com/umicro/uView/issues/944) 💬 1 | [umicro/uView](https://github.com/umicro/uView) | 4.2k | 🟡 help wanted | 2026-12-27 |  |
+| [u-modal 点击遮罩，未调用cancel 事件，虽然可以监听show, 但是还是建议增加](https://github.com/umicro/uView/issues/941) | [umicro/uView](https://github.com/umicro/uView) | 4.2k | 🟡 help wanted | 2026-12-27 |  |
+| [u-divider支持border-style选择](https://github.com/umicro/uView/issues/938) | [umicro/uView](https://github.com/umicro/uView) | 4.2k | 🟡 help wanted | 2026-12-27 |  |
+| [输入框组件（input）不支持 uni 配置项：softinputMode（隐藏 IOS 底部的“完成状态栏”）](https://github.com/umicro/uView/issues/929) | [umicro/uView](https://github.com/umicro/uView) | 4.2k | 🟡 help wanted | 2026-12-27 |  |
+| [queryParams 没有进行encodeURIComponent操作](https://github.com/umicro/uView/issues/905) | [umicro/uView](https://github.com/umicro/uView) | 4.2k | 🟡 help wanted | 2026-12-27 |  |
+| [checkbox 不传name属性u-checkbox__label不应展示或渲染](https://github.com/umicro/uView/issues/902) | [umicro/uView](https://github.com/umicro/uView) | 4.2k | 🟡 help wanted | 2026-12-27 |  |
+| [【优化建议】u-number-box](https://github.com/umicro/uView/issues/974) | [umicro/uView](https://github.com/umicro/uView) | 4.2k | 🟡 help wanted | 2026-12-27 |  |
+| [希望环形进度条增加canvas 2d渲染](https://github.com/umicro/uView/issues/967) 💬 1 | [umicro/uView](https://github.com/umicro/uView) | 4.2k | 🟡 help wanted | 2026-12-27 |  |
+| [select 组件 多级联动,数据里面包含空的children会报错,建议加空数组判断](https://github.com/umicro/uView/issues/950) | [umicro/uView](https://github.com/umicro/uView) | 4.2k | 🟡 help wanted | 2026-12-27 |  |
+| [CircleProgress圆形进度条支持canvas2d](https://github.com/umicro/uView/issues/1246) 💬 1 | [umicro/uView](https://github.com/umicro/uView) | 4.2k | 🟡 help wanted | 2026-12-27 |  |
 | [When "flat" reference is turned on bed mesh, cursor snaps to it](https://github.com/mainsail-crew/mainsail/issues/2157) 💬 1 | [mainsail-crew/mainsail](https://github.com/mainsail-crew/mainsail) | 2.3k | 🟢 beginner | 2026-12-27 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/mainsail-crew/mainsail/blob/HEAD/CONTRIBUTING.md) |
-| [欢迎贡献你的首款弥音插件（Navidrome/Last.fm/白噪音等）或分享第三方扩展源](https://github.com/HaydenXue/puretone/issues/88) | [HaydenXue/puretone](https://github.com/HaydenXue/puretone) | 439 | 🟢 beginner | 2026-12-23 | [📘 guide](https://github.com/HaydenXue/puretone/blob/HEAD/CONTRIBUTING.md) |
-| [桌面端 Linux（AppImage / .deb / MPRIS 媒体集成）适配与 CI 打包](https://github.com/HaydenXue/puretone/issues/89) | [HaydenXue/puretone](https://github.com/HaydenXue/puretone) | 439 | 🟡 help wanted | 2026-12-23 | [📘 guide](https://github.com/HaydenXue/puretone/blob/HEAD/CONTRIBUTING.md) |
+| [欢迎贡献你的首款弥音插件（Navidrome/Last.fm/白噪音等）或分享第三方扩展源](https://github.com/HaydenXue/puretone/issues/88) | [HaydenXue/puretone](https://github.com/HaydenXue/puretone) | 441 | 🟢 beginner | 2026-12-23 | [📘 guide](https://github.com/HaydenXue/puretone/blob/HEAD/CONTRIBUTING.md) |
+| [桌面端 Linux（AppImage / .deb / MPRIS 媒体集成）适配与 CI 打包](https://github.com/HaydenXue/puretone/issues/89) | [HaydenXue/puretone](https://github.com/HaydenXue/puretone) | 441 | 🟡 help wanted | 2026-12-23 | [📘 guide](https://github.com/HaydenXue/puretone/blob/HEAD/CONTRIBUTING.md) |
 | [Show humidity (and other extra values) for temperature sensors whose type isn't in additionalSensors](https://github.com/mainsail-crew/mainsail/issues/2755) 💬 2 | [mainsail-crew/mainsail](https://github.com/mainsail-crew/mainsail) | 2.3k | 🟢 beginner | 2026-12-12 | 🤖 disclose AI use · 🔏 DCO · [📘 guide](https://github.com/mainsail-crew/mainsail/blob/HEAD/CONTRIBUTING.md) |
 | [\[Feature Request\]: Grey option for main and secondary color theme](https://github.com/FreeTubeApp/FreeTube/issues/2600) 💬 7 | [FreeTubeApp/FreeTube](https://github.com/FreeTubeApp/FreeTube) | 22.8k | 🟢 beginner | 2026-10-31 | [📘 guide](https://github.com/FreeTubeApp/FreeTube/blob/HEAD/CONTRIBUTING.md) |
 | [Knowledge base: SEO settings for articles](https://github.com/frappe/helpdesk/issues/3915) 💬 4 | [frappe/helpdesk](https://github.com/frappe/helpdesk) | 3.6k | 🟢 beginner | 2026-10-30 |  |
