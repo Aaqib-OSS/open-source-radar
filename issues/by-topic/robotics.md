@@ -1,8 +1,8 @@
 # Robotics issues
 
-**42** open issues (26 labeled for beginners) across **13** projects tagged with topics like `robotics`, `ros`, `ros2`, `drones`, `autonomous-vehicles`, `slam`.
+**43** open issues (28 labeled for beginners) across **14** projects tagged with topics like `robotics`, `ros`, `ros2`, `drones`, `autonomous-vehicles`, `slam`.
 
-> Updated automatically on **2026-12-29 02:03 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2026-12-29 14:33 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://radar.tanbirramim.com/). New here? Start with the [guide](../../guide/README.md).
 
@@ -10,7 +10,7 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
-| [feat(interfaces): expose MemoryWhale evidence in the Codewhale TUI](https://github.com/wuisabel-gif/MemWhale/issues/285) 💬 7 | [wuisabel-gif/MemWhale](https://github.com/wuisabel-gif/MemWhale) | 239 | 🟡 help wanted | 2026-12-28 | [📘 guide](https://github.com/wuisabel-gif/MemWhale/blob/HEAD/CONTRIBUTING.md) |
+| [position_controllers/JointGroupPositionController deprecated for ROS 2 Lyrical on Ubuntu 26.04](https://github.com/lbr-stack/lbr_fri_ros2_stack/issues/408) 💬 1 | [lbr-stack/lbr_fri_ros2_stack](https://github.com/lbr-stack/lbr_fri_ros2_stack) | 282 | 🟢 beginner | 2026-12-29 | [📘 guide](https://github.com/lbr-stack/lbr_fri_ros2_stack/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Playback unpauses on seek](https://github.com/gazebosim/gz-sim/issues/720) 💬 3 | [gazebosim/gz-sim](https://github.com/gazebosim/gz-sim) | 1.6k | 🟢 beginner | 2026-12-27 | [📘 guide](https://github.com/gazebosim/gz-sim/blob/HEAD/CONTRIBUTING.md) |
 | [Book chapter 7: Building a map (grid maps, cost map, potential field, NDT)](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/issues/202) 💬 1 | [ShisatoYano/AutonomousVehicleControlBeginnersGuide](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide) | 2.1k | 🟡 help wanted | 2026-12-24 | [📘 guide](https://github.com/ShisatoYano/AutonomousVehicleControlBeginnersGuide/blob/HEAD/.github/CONTRIBUTING.md) |
 | [test(completions): check client-specific integration options](https://github.com/wuisabel-gif/MemWhale/issues/782) 💬 3 | [wuisabel-gif/MemWhale](https://github.com/wuisabel-gif/MemWhale) | 239 | 🟢 beginner | 2026-12-24 | [📘 guide](https://github.com/wuisabel-gif/MemWhale/blob/HEAD/CONTRIBUTING.md) |
@@ -45,10 +45,11 @@
 | [Geospatial types and GIS support](https://github.com/questdb/questdb/issues/4899) 💬 2 | [questdb/questdb](https://github.com/questdb/questdb) | 17.6k | 🟡 help wanted | 2026-10-28 | ✍️ CLA · 🔏 DCO · [📘 guide](https://github.com/questdb/questdb/blob/HEAD/CONTRIBUTING.md) |
 | [Adopt ros_gz_bridge format for ros_gz_image](https://github.com/gazebosim/ros_gz/issues/701) 💬 3 | [gazebosim/ros_gz](https://github.com/gazebosim/ros_gz) | 559 | 🟡 help wanted | 2026-10-26 | [📘 guide](https://github.com/gazebosim/ros_gz/blob/HEAD/CONTRIBUTING.md) |
 | [Feature request: ability to updating link mass during runtime.](https://github.com/gazebosim/gz-sim/issues/2733) 💬 9 | [gazebosim/gz-sim](https://github.com/gazebosim/gz-sim) | 1.6k | 🟡 help wanted | 2026-10-22 | [📘 guide](https://github.com/gazebosim/gz-sim/blob/HEAD/CONTRIBUTING.md) |
-| [Users are unable to view the live camera feed without installing the SSL CA certificate in the browser.](https://github.com/open-nvr/open-nvr/issues/29) | [open-nvr/open-nvr](https://github.com/open-nvr/open-nvr) | 313 | 🟢 beginner | 2026-10-11 | ✍️ CLA · 🔏 DCO · [📘 guide](https://github.com/open-nvr/open-nvr/blob/HEAD/CONTRIBUTING.md) |
-| [Code Formatting tool and rule is missing](https://github.com/open-nvr/open-nvr/issues/6) | [open-nvr/open-nvr](https://github.com/open-nvr/open-nvr) | 313 | 🟢 beginner | 2026-10-11 | ✍️ CLA · 🔏 DCO · [📘 guide](https://github.com/open-nvr/open-nvr/blob/HEAD/CONTRIBUTING.md) |
+| [Users are unable to view the live camera feed without installing the SSL CA certificate in the browser.](https://github.com/open-nvr/open-nvr/issues/29) | [open-nvr/open-nvr](https://github.com/open-nvr/open-nvr) | 314 | 🟢 beginner | 2026-10-11 | ✍️ CLA · 🔏 DCO · [📘 guide](https://github.com/open-nvr/open-nvr/blob/HEAD/CONTRIBUTING.md) |
+| [Code Formatting tool and rule is missing](https://github.com/open-nvr/open-nvr/issues/6) | [open-nvr/open-nvr](https://github.com/open-nvr/open-nvr) | 314 | 🟢 beginner | 2026-10-11 | ✍️ CLA · 🔏 DCO · [📘 guide](https://github.com/open-nvr/open-nvr/blob/HEAD/CONTRIBUTING.md) |
 | [Add VSLAM or 3D lidar SLAM algorithms](https://github.com/AtsushiSakai/PythonRobotics/issues/1219) 💬 7 | [AtsushiSakai/PythonRobotics](https://github.com/AtsushiSakai/PythonRobotics) | 31.2k | 🟡 help wanted | 2026-10-10 | [📘 guide](https://github.com/AtsushiSakai/PythonRobotics/blob/HEAD/CONTRIBUTING.md) |
 | [Support object populations](https://github.com/gazebosim/gz-sim/issues/240) 💬 4 | [gazebosim/gz-sim](https://github.com/gazebosim/gz-sim) | 1.6k | 🟡 help wanted | 2026-09-24 | [📘 guide](https://github.com/gazebosim/gz-sim/blob/HEAD/CONTRIBUTING.md) |
+| [New RealtimePublisher constructor](https://github.com/lbr-stack/lbr_fri_ros2_stack/issues/403) | [lbr-stack/lbr_fri_ros2_stack](https://github.com/lbr-stack/lbr_fri_ros2_stack) | 282 | 🟢 beginner | 2026-09-16 | [📘 guide](https://github.com/lbr-stack/lbr_fri_ros2_stack/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Consider feature adoption: Vector PP and Stanley within RPP package](https://github.com/ros-navigation/navigation2/issues/5952) 💬 10 | [ros-navigation/navigation2](https://github.com/ros-navigation/navigation2) | 5.3k | 🟡 help wanted | 2026-09-10 | 🔏 DCO · [📘 guide](https://github.com/ros-navigation/navigation2/blob/HEAD/CONTRIBUTING.md) |
 | [controllers hardly use realtime_tools, they should](https://github.com/ros-controls/ros2_controllers/issues/302) 💬 9 | [ros-controls/ros2_controllers](https://github.com/ros-controls/ros2_controllers) | 888 | 🟡 help wanted | 2026-08-05 |  |
 | [Support uniform &lt;scale&gt; tag for skeletal animations in &lt;actor&gt; elements (DAE/BVH)](https://github.com/gazebosim/gz-sim/issues/3440) 💬 1 | [gazebosim/gz-sim](https://github.com/gazebosim/gz-sim) | 1.6k | 🟡 help wanted | 2026-08-03 | [📘 guide](https://github.com/gazebosim/gz-sim/blob/HEAD/CONTRIBUTING.md) |
