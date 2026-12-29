@@ -1,7 +1,7 @@
 {
  "about": "People with commits on Radar's default branch, from the GitHub API. 'photo' lists accounts whose avatar is a photo of a person (checked by eye), so the home page crowd shows real faces; everyone appears in the full wall.",
  "source": "https://api.github.com/repos/TanbirRamim/open-source-radar/contributors",
- "checked": "2026-12-28",
+ "checked": "2026-12-29",
  "owner": "TanbirRamim",
  "repo": "https://github.com/TanbirRamim/open-source-radar",
  "photo": [
@@ -125,6 +125,11 @@
    "login": "badrisatyam1-ctrl",
    "contributions": 5,
    "avatar": "https://avatars.githubusercontent.com/u/240858953?v=4"
+  },
+  {
+   "login": "xingyueweiwei",
+   "contributions": 5,
+   "avatar": "https://avatars.githubusercontent.com/u/329614481?v=4"
   },
   {
    "login": "AkashGowdaNC",
@@ -387,11 +392,6 @@
    "avatar": "https://avatars.githubusercontent.com/u/97274893?v=4"
   },
   {
-   "login": "xingyueweiwei",
-   "contributions": 2,
-   "avatar": "https://avatars.githubusercontent.com/u/329614481?v=4"
-  },
-  {
    "login": "yyashikasharmaa",
    "contributions": 2,
    "avatar": "https://avatars.githubusercontent.com/u/181880906?v=4"
@@ -520,6 +520,11 @@
    "login": "ChandreshwarNathTripathi",
    "contributions": 1,
    "avatar": "https://avatars.githubusercontent.com/u/255928599?v=4"
+  },
+  {
+   "login": "CoBrIX44",
+   "contributions": 1,
+   "avatar": "https://avatars.githubusercontent.com/u/247298049?v=4"
   },
   {
    "login": "ConsistDust3838",
@@ -1044,29 +1049,53 @@
  ],
  "stats": {
   "source": "GitHub API, merged pull requests on TanbirRamim/open-source-radar; outside = author is not the owner or a bot",
-  "as_of": "2026-12-28",
-  "outside_contributors": 194,
-  "outside_merged_prs": 355,
+  "as_of": "2026-12-29",
+  "outside_contributors": 195,
+  "outside_merged_prs": 359,
   "median_merge_minutes": 56,
-  "p75_merge_hours": 3.8,
-  "p90_merge_hours": 16.9,
-  "share_merged_within_24h": 0.938,
+  "p75_merge_hours": 3.9,
+  "p90_merge_hours": 16.4,
+  "share_merged_within_24h": 0.939,
   "first_merge": "2026-09-15",
   "last_merge": "2026-12-28",
   "outside_merged_prs_per_month": {
    "2026-09": 6,
    "2026-10": 106,
    "2026-11": 57,
-   "2026-12": 186
+   "2026-12": 190
   },
   "new_outside_contributors_per_month": {
    "2026-09": 6,
    "2026-10": 76,
    "2026-11": 32,
-   "2026-12": 80
+   "2026-12": 81
   }
  },
  "recent_merged": [
+  {
+   "number": 1083,
+   "title": "Contributor page: On Radar chips, sitemap, llms.txt and translations",
+   "login": "xingyueweiwei",
+   "merged_at": "2026-12-28T23:12:06Z"
+  },
+  {
+   "number": 1079,
+   "title": "Translate guide chapter 2 (setup) to Simplified Chinese",
+   "login": "xingyueweiwei",
+   "merged_at": "2026-12-28T23:06:44Z"
+  },
+  {
+   "number": 1077,
+   "title": "Contributor page: group merged PRs by project and render the list",
+   "login": "xingyueweiwei",
+   "merged_at": "2026-12-28T17:19:44Z"
+  },
+  {
+   "number": 1078,
+   "title": "Pipeline: give each issue a kind",
+   "login": "CoBrIX44",
+   "merged_at": "2026-12-28T17:18:34Z"
+  },
   {
    "number": 1076,
    "title": "docs: translate chapter 6 to Hebrew (#1002)",
@@ -1282,41 +1311,35 @@
    "title": "Version asset links in the scheduled refresh deploy",
    "login": "ShashwatSingh321",
    "merged_at": "2026-12-20T17:09:04Z"
-  },
-  {
-   "number": 976,
-   "title": "Translate \"guide/\" to Indonesian",
-   "login": "oasisbim",
-   "merged_at": "2026-12-20T07:07:34Z"
-  },
-  {
-   "number": 971,
-   "title": "Add the issue tracker storage module (#960)",
-   "login": "ConsistDust3838",
-   "merged_at": "2026-12-18T18:20:58Z"
-  },
-  {
-   "number": 970,
-   "title": "test: cover radar star count edge cases",
-   "login": "shankarpranith",
-   "merged_at": "2026-12-18T14:48:50Z"
-  },
-  {
-   "number": 955,
-   "title": "Translate chapter 4 (find an issue) to Ukrainian (Issue #943)",
-   "login": "RaunakTiwari798",
-   "merged_at": "2026-12-18T11:35:01Z"
   }
  ],
  "good_first_issues": [
   {
-   "number": 1007,
-   "title": "Translate chapter 2 (setup) to Simplified Chinese",
+   "number": 1082,
+   "title": "Translate chapter 8 (reviews) to Serbian",
    "labels": [
     "translation"
    ],
    "claimed": false,
-   "created_at": "2026-12-22T23:18:55Z"
+   "created_at": "2026-12-28T17:30:27Z"
+  },
+  {
+   "number": 1081,
+   "title": "Translate chapter 10 (reading a codebase) to Polish",
+   "labels": [
+    "translation"
+   ],
+   "claimed": false,
+   "created_at": "2026-12-28T17:30:27Z"
+  },
+  {
+   "number": 1080,
+   "title": "Translate chapter 7 (communication) to Hebrew",
+   "labels": [
+    "translation"
+   ],
+   "claimed": false,
+   "created_at": "2026-12-28T17:30:26Z"
   },
   {
    "number": 975,
