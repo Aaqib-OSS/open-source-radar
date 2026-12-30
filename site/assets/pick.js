@@ -67,6 +67,7 @@
     if (mergesFast(repo)) {
       out.push({ key: health.hours <= 24 ? "pick.mergeDay" : "pick.mergeDays", tone: "good", values: {} });
     }
+    if (keepsContributors(repo)) out.push({ key: "pick.returning", tone: "good", values: {} });
     // A closed linked PR means someone already tried, so "nobody's on it" would contradict the badge.
     if (issue.comments === 0 && !issue.closed_pr) out.push({ key: "pick.quiet", tone: "good", values: {} });
     if (age <= 14) out.push({ key: "pick.fresh", tone: "good", values: {} });
@@ -153,6 +154,11 @@
   // projects keep the order they arrived in, so the sort stays stable.
   // True once the pipeline has scored at least one project (#986). Until then the
   // "Most welcoming project" sort would only repeat "Recently updated".
+  // True once some project clears keepsContributors, so the "regulars" filter can't empty the list.
+  function anyKeepsContributors(repositories) {
+    return Object.values(repositories || {}).some(keepsContributors);
+  }
+
   function hasWelcomeScores(repositories) {
     return Object.values(repositories).some((repo) => typeof repo?.welcome?.score === "number");
   }
@@ -227,7 +233,7 @@
   }
 
   const api = {
-    mergesFast, isWelcoming, smallProject, keepsContributors, mergeSpeed, isDocsIssue, signals, score, bestBets, byScore, byWelcoming,
+    mergesFast, isWelcoming, smallProject, keepsContributors, anyKeepsContributors, mergeSpeed, isDocsIssue, signals, score, bestBets, byScore, byWelcoming,
     hasWelcomeScores, welcomeScore, welcomeTone, welcomeParts, WELCOME_WEIGHTS, mergeHealth, demoteStalled,
   };
   if (typeof window !== "undefined") window.RadarPick = api;
