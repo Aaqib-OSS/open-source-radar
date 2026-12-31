@@ -8311,3 +8311,29 @@ class MaintainerWantedTests(unittest.TestCase):
             self.assertEqual(radar.main(["maintainer-wanted"]), 0)
         github.assert_called_once_with("test-token")
         collect.assert_called_once()
+
+
+class RateLimitedTests(unittest.TestCase):
+    def test_spots_primary_and_secondary_limits(self):
+        for error in (
+            {"type": "RATE_LIMITED"},
+            {"message": "You have exceeded a secondary rate limit."},
+            # The type alone decides, even on an error tied to a field.
+            {"type": "RATE_LIMITED", "path": ["r0", "issues"]},
+        ):
+            with self.subTest(error=error):
+                self.assertTrue(radar.rate_limited({"errors": [error]}))
+        # One rate limit among unrelated errors is enough.
+        self.assertTrue(radar.rate_limited({"errors": [{"type": "NOT_FOUND"}, "noise", {"type": "RATE_LIMITED"}]}))
+
+    def test_ignores_other_errors_and_malformed_entries(self):
+        for response in (
+            {},
+            {"errors": None},
+            {"errors": ["rate limit"]},
+            {"errors": [{"type": "NOT_FOUND", "message": None}]},
+            # An error with a path is about one field, not the whole request.
+            {"errors": [{"path": ["repository"], "message": "rate limit"}]},
+        ):
+            with self.subTest(response=response):
+                self.assertFalse(radar.rate_limited(response))
