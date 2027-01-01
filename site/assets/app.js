@@ -142,6 +142,7 @@
   }
 
   const TRACKER_STATUS_FALLBACKS = {
+    tracked: "Tracking",
     claimed: "Claimed",
     forked: "Forked",
     pr: "PR opened",
@@ -1028,6 +1029,7 @@
     const trackControls = node.querySelector(".track-controls");
     const trackStatus = node.querySelector(".track-status");
     const trackNext = node.querySelector(".track-next");
+    const trackClaim = node.querySelector(".track-claim");
     const trackStop = node.querySelector(".track-stop");
     if (tracker && trackButton && trackControls) {
       const issueTitle = displayTitle(issue.title);
@@ -1050,10 +1052,23 @@
         const shown = entry.done ? "done" : entry.status;
         trackStatus.textContent = trackerStatusLabel(shown);
         trackStatus.dataset.status = shown;
+        const step = !entry.done && entry.status === "tracked" ? tracker.nextStep(issue.url, entry) : null;
+        trackClaim.hidden = step?.kind !== "comment";
+        if (!trackClaim.hidden) {
+          trackClaim.href = step.href;
+          // The header's words for this step: they're translated in every locale.
+          const todo = trackerText("go.stepClaim", "comment to claim it");
+          const label = trackerText("go.nextStepFormat", `Next: ${todo}`, { step: todo });
+          trackClaim.textContent = label;
+          trackClaim.setAttribute("aria-label", `${label} (${issue.repo})`);
+        }
         const next = entry.done ? null : tracker.nextStatus(entry.status);
         if (next) {
           const nextLabel = trackerStatusLabel(next);
-          const nextText = trackerText("tracker.next", `Next: ${nextLabel}`, { status: nextLabel });
+          // While the next step is a comment on GitHub, this button is how you say it's done.
+          const nextText = next === "claimed"
+            ? trackerText("tracker.claimedIt", "I've claimed it")
+            : trackerText("tracker.next", `Next: ${nextLabel}`, { status: nextLabel });
           trackNext.hidden = false;
           trackNext.textContent = nextText;
           trackNext.setAttribute("aria-label", `${nextText} (${issue.repo})`);
@@ -1074,7 +1089,7 @@
         trackedIssues = tracker.update(siteStorage(), (fresh) => tracker.track(fresh, { url: issue.url, repo: issue.repo, title: issueTitle }, tracker.today()), trackedIssues);
         renderTrack();
         trackButton.closest("details")?.removeAttribute("open");
-        (trackNext.hidden ? trackStop : trackNext).focus();
+        (trackClaim.hidden ? (trackNext.hidden ? trackStop : trackNext) : trackClaim).focus();
       });
       trackNext.addEventListener("click", () => {
         let next = null;

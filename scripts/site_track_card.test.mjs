@@ -42,6 +42,8 @@ test("tracked status survives a reload through storage", () => {
   let state = load(store);
   state = track(state, issue, "2026-12-21");
   state = setStatus(state, issue.url, nextStatus(state[issue.url].status), "2026-12-21");
+  assert.equal(state[issue.url].status, "claimed");
+  state = setStatus(state, issue.url, nextStatus(state[issue.url].status), "2026-12-21");
   save(store, state);
 
   const reloaded = load(store);
@@ -73,6 +75,28 @@ test("app.js wires accessible controls, persistence, forkUrl on forked, and focu
   assert.match(app, /trackStop\.setAttribute\("aria-label"/);
   assert.match(app, /if \(next === "forked"\) window\.open\(forkUrl\(repo\), "_blank", "noopener"\)/);
   assert.match(app, /trackButton\.focus\(\)/);
+});
+
+test("both card pages link to the shared claim step", () => {
+  for (const [html, script] of [[index, app], [read("../site/for-you/index.html"), read("../site/assets/for-you.js")]]) {
+    assert.match(html, /<a class="link-button track-claim" target="_blank" rel="noopener" hidden><\/a>/);
+    assert.match(script, /tracker\.nextStep\(issue\.url, entry\)/);
+    assert.match(script, /trackClaim\.href = step\.href/);
+    assert.match(script, /trackerText\("go\.stepClaim", "comment to claim it"\)/);
+  }
+});
+
+test("a tracked issue can be marked claimed from the card, so it never gets stuck at Tracking", () => {
+  for (const script of [app, read("../site/assets/for-you.js")]) {
+    assert.match(script, /next === "claimed"\s*\? trackerText\("tracker\.claimedIt", "I've claimed it"\)/);
+    assert.doesNotMatch(script, /status (?:!==|===) "tracked" (?:\?|&&) (?:null|tracker\.nextStatus)/, "the button isn't switched off for tracked issues");
+  }
+  for (const code of ["bn", "de", "es", "fr", "hi", "id", "it", "ja", "ko", "pl", "pt", "th", "tr", "uk", "vi", "zh"]) {
+    const locale = read(`../site/assets/i18n/${code}.js`);
+    for (const key of ["tracker.status.tracked", "tracker.claimedIt", "go.stepClaim", "go.nextStepFormat"]) {
+      assert.ok(locale.includes(`"${key}": "`), `${code} has ${key}`);
+    }
+  }
 });
 
 test("tracker controls are styled for light/dark themes and omitted from print", () => {

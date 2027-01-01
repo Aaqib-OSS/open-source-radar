@@ -4,7 +4,7 @@
   "use strict";
 
   const KEY = "radar-tracked-issues";
-  const STATUSES = ["claimed", "forked", "pr", "merged"];
+  const STATUSES = ["tracked", "claimed", "forked", "pr", "merged"];
 
   function isPlainObject(value) {
     return Boolean(value) && typeof value === "object" && !Array.isArray(value);
@@ -257,7 +257,8 @@
     let base = "tracked";
     if (pr) base = pr.state === "merged" ? "merged" : pr.state === "open" ? "pr" : "closed";
     else if (status === "pr" || status === "merged") base = "pr";
-    else if (status === "forked" || (me !== "" && people.includes(me))) base = "engaged";
+    // "claimed" used to be stored by Track this itself; now it means you said so, like "forked".
+    else if (status === "claimed" || status === "forked" || (me !== "" && people.includes(me))) base = "engaged";
     const finished = entry?.done === true || status === "merged";
     const step = base === "merged" ? "merged" : finished ? "done" : base;
 
@@ -452,7 +453,7 @@
   }
 
   // What to do next for an issue at this step.
-  function nextStep(url, entry, derived) {
+  function nextStep(url, entry, derived = derive(entry)) {
     const base = `https://github.com/${parseIssueUrl(url)?.repo || entry?.repo}`;
     const prUrl = derived.pr ? derived.pr.url : `${base}/pulls`;
     if (derived.step === "tracked") return { kind: "comment", href: url };

@@ -541,7 +541,7 @@
   const CONTRIBUTING_PATHS = new Set(["CONTRIBUTING.md", ".github/CONTRIBUTING.md", "docs/CONTRIBUTING.md", "CONTRIBUTING.rst"]);
   const LEVEL_LABELS = new Set(["good first issue", "help wanted"]);
   const GLOSSARY_URL = "https://github.com/TanbirRamim/open-source-radar/blob/main/guide/glossary.md";
-  const TRACKER_STATUS = { claimed: "Claimed", forked: "Forked", pr: "PR opened", merged: "Merged" };
+  const TRACKER_STATUS = { tracked: "Tracking", claimed: "Claimed", forked: "Forked", pr: "PR opened", merged: "Merged" };
 
   const storage = (() => { try { return window.localStorage; } catch (e) { return null; } })();
   const session = (() => { try { return window.sessionStorage; } catch (e) { return null; } })();
@@ -821,6 +821,7 @@
     if (tracker) {
       const trackStatus = node.querySelector(".track-status");
       const trackNext = node.querySelector(".track-next");
+      const trackClaim = node.querySelector(".track-claim");
       const trackStop = node.querySelector(".track-stop");
       const issueTitle = displayTitle(issue.title);
       const statusLabel = (value) => trackerText(`tracker.status.${value}`, TRACKER_STATUS[value] ?? value);
@@ -841,10 +842,23 @@
         trackControls.hidden = false;
         trackStatus.textContent = statusLabel(entry.status);
         trackStatus.dataset.status = entry.status;
+        const step = !entry.done && entry.status === "tracked" ? tracker.nextStep(issue.url, entry) : null;
+        trackClaim.hidden = step?.kind !== "comment";
+        if (!trackClaim.hidden) {
+          trackClaim.href = step.href;
+          // The header's words for this step: they're translated in every locale.
+          const todo = trackerText("go.stepClaim", "comment to claim it");
+          const label = trackerText("go.nextStepFormat", `Next: ${todo}`, { step: todo });
+          trackClaim.textContent = label;
+          trackClaim.setAttribute("aria-label", `${label} (${issue.repo})`);
+        }
         const next = tracker.nextStatus(entry.status);
         trackNext.hidden = !next;
         if (next) {
-          const nextText = trackerText("tracker.next", `Next: ${statusLabel(next)}`, { status: statusLabel(next) });
+          // While the next step is a comment on GitHub, this button is how you say it's done.
+          const nextText = next === "claimed"
+            ? trackerText("tracker.claimedIt", "I've claimed it")
+            : trackerText("tracker.next", `Next: ${statusLabel(next)}`, { status: statusLabel(next) });
           trackNext.textContent = nextText;
           trackNext.setAttribute("aria-label", `${nextText} (${issue.repo})`);
         }
@@ -858,7 +872,7 @@
         tracker.save(storage, trackedIssues);
         renderTrack();
         trackButton.closest("details")?.removeAttribute("open");
-        (trackNext.hidden ? trackStop : trackNext).focus();
+        (trackClaim.hidden ? (trackNext.hidden ? trackStop : trackNext) : trackClaim).focus();
       });
       trackNext.addEventListener("click", () => {
         const next = trackedIssues[issue.url] && tracker.nextStatus(trackedIssues[issue.url].status);
