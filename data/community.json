@@ -68,7 +68,7 @@
  "contributors": [
   {
    "login": "TanbirRamim",
-   "contributions": 333,
+   "contributions": 334,
    "avatar": "https://avatars.githubusercontent.com/u/96797470?v=4"
   },
   {
@@ -1371,6 +1371,15 @@
   }
  ],
  "good_first_issues": [
+  {
+   "number": 1141,
+   "title": "Translate chapter 4 (find an issue) to Chinese",
+   "labels": [
+    "translation"
+   ],
+   "claimed": false,
+   "created_at": "2027-01-01T15:37:10Z"
+  },
   {
    "number": 1126,
    "title": "Translate chapter 8 (reviews) to Hebrew",

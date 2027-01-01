@@ -1,10 +1,10 @@
 # Julia issues
 
-**53** open issues (31 labeled for beginners) across **18** active Julia projects.
+**61** open issues (35 labeled for beginners) across **26** active Julia projects.
 
 [Julia quickstart](../../languages/julia.md) · [RSS feed](https://radar.tanbirramim.com/feeds/julia.xml)
 
-> Updated automatically on **2027-01-01 14:45 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2027-01-01 16:10 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://radar.tanbirramim.com/). New here? Start with the [guide](../../guide/README.md).
 
@@ -34,8 +34,11 @@
 | [Check Float32 restart queues and backward iteration in ARKODE and IDA](https://github.com/SciML/Sundials.jl/issues/610) 💬 1 | [SciML/Sundials.jl](https://github.com/SciML/Sundials.jl) | 217 | 🟡 help wanted | 2026-12-29 |  |
 | [Strip zygote frames from mutation error stack trace](https://github.com/FluxML/Zygote.jl/issues/1501) 💬 2 | [FluxML/Zygote.jl](https://github.com/FluxML/Zygote.jl) | 1.6k | 🟡 help wanted | 2026-12-25 |  |
 | [Add devdocs for important internal functions](https://github.com/FluxML/Zygote.jl/issues/1274) 💬 3 | [FluxML/Zygote.jl](https://github.com/FluxML/Zygote.jl) | 1.6k | 🟢 beginner | 2026-12-25 |  |
+| [Plots.jl integration: grouping data leads to wrong errorbars](https://github.com/JuliaPhysics/Measurements.jl/issues/170) 💬 2 | [JuliaPhysics/Measurements.jl](https://github.com/JuliaPhysics/Measurements.jl) | 538 | 🟡 help wanted | 2026-12-21 |  |
+| [Roadmap and ideas for Molly.jl development](https://github.com/JuliaMolSim/Molly.jl/issues/2) 💬 51 | [JuliaMolSim/Molly.jl](https://github.com/JuliaMolSim/Molly.jl) | 510 | 🟢 beginner | 2026-12-16 |  |
 | [Add a 'BVHTree' field to 'GeoTable'](https://github.com/JuliaEarth/GeoStats.jl/issues/606) 💬 2 | [JuliaEarth/GeoStats.jl](https://github.com/JuliaEarth/GeoStats.jl) | 598 | 🟡 help wanted | 2026-12-15 | [📘 guide](https://github.com/JuliaEarth/GeoStats.jl/blob/HEAD/CONTRIBUTING.md) |
 | [Implement '@formula' support in 'Kriging' model](https://github.com/JuliaEarth/GeoStats.jl/issues/573) 💬 2 | [JuliaEarth/GeoStats.jl](https://github.com/JuliaEarth/GeoStats.jl) | 598 | 🟡 help wanted | 2026-12-01 | [📘 guide](https://github.com/JuliaEarth/GeoStats.jl/blob/HEAD/CONTRIBUTING.md) |
+| [Tab completion of symbols](https://github.com/JuliaDebug/Debugger.jl/issues/233) 💬 3 | [JuliaDebug/Debugger.jl](https://github.com/JuliaDebug/Debugger.jl) | 515 | 🟢 beginner | 2026-12-01 |  |
 | [FR: Random sampler for 'Iterators.ProductIterator'](https://github.com/JuliaLang/julia/issues/43266) 💬 5 | [JuliaLang/julia](https://github.com/JuliaLang/julia) | 49.4k | 🟢 beginner | 2026-11-13 | 🤖 disclose AI use · [📘 guide](https://github.com/JuliaLang/julia/blob/HEAD/CONTRIBUTING.md) |
 | [Explicitly document the 'missing' behavior for all functions that handle 'missing' values](https://github.com/JuliaLang/julia/issues/45142) 💬 4 | [JuliaLang/julia](https://github.com/JuliaLang/julia) | 49.4k | 🟢 beginner | 2026-11-13 | 🤖 disclose AI use · [📘 guide](https://github.com/JuliaLang/julia/blob/HEAD/CONTRIBUTING.md) |
 | [Better error message when uuid is not present in Project.toml](https://github.com/JuliaLang/PackageCompiler.jl/issues/1033) 💬 3 | [JuliaLang/PackageCompiler.jl](https://github.com/JuliaLang/PackageCompiler.jl) | 1.6k | 🟢 beginner | 2026-11-11 |  |
@@ -57,11 +60,16 @@
 | [ComplexF32 eigen can return 'NaN' unexpectedly](https://github.com/JuliaGPU/CUDA.jl/issues/2186) 💬 2 | [JuliaGPU/CUDA.jl](https://github.com/JuliaGPU/CUDA.jl) | 1.4k | 🟡 help wanted | 2026-10-19 |  |
 | [CUSPARSE: Float16 sparse arrays fail on arithmetic of opposite transpositions](https://github.com/JuliaGPU/CUDA.jl/issues/2284) | [JuliaGPU/CUDA.jl](https://github.com/JuliaGPU/CUDA.jl) | 1.4k | 🟡 help wanted | 2026-10-19 |  |
 | [Base.stack is underperforming.](https://github.com/JuliaGPU/CUDA.jl/issues/2248) 💬 2 | [JuliaGPU/CUDA.jl](https://github.com/JuliaGPU/CUDA.jl) | 1.4k | 🟢 beginner | 2026-10-19 |  |
+| [Support authentication when downloading files (e.g. artifacts)](https://github.com/JuliaLang/Pkg.jl/issues/4247) 💬 4 | [JuliaLang/Pkg.jl](https://github.com/JuliaLang/Pkg.jl) | 682 | 🟡 help wanted | 2026-10-07 |  |
+| [Conjugate heat transfer, requires implementation of new temperature scalar transport equation](https://github.com/WaterLily-jl/WaterLily.jl/issues/172) 💬 15 | [WaterLily-jl/WaterLily.jl](https://github.com/WaterLily-jl/WaterLily.jl) | 865 | 🟡 help wanted | 2026-09-27 | [📘 guide](https://github.com/WaterLily-jl/WaterLily.jl/blob/HEAD/.github/CONTRIBUTING.md) |
 | [Missing Rmath derivatives](https://github.com/EnzymeAD/Enzyme.jl/issues/1620) 💬 2 | [EnzymeAD/Enzyme.jl](https://github.com/EnzymeAD/Enzyme.jl) | 597 | 🟡 help wanted | 2026-09-14 | [📘 guide](https://github.com/EnzymeAD/Enzyme.jl/blob/HEAD/CONTRIBUTING.md) |
 | [Can't turn off range and indexing parentheses](https://github.com/JuliaEditorSupport/JuliaFormatter.jl/issues/877) 💬 1 | [JuliaEditorSupport/JuliaFormatter.jl](https://github.com/JuliaEditorSupport/JuliaFormatter.jl) | 652 | 🟢 beginner | 2026-09-10 |  |
+| [Utilize DocumenterCodeblocks.jl in all subpackages of the ecosystem](https://github.com/JuliaDynamics/DynamicalSystems.jl/issues/270) | [JuliaDynamics/DynamicalSystems.jl](https://github.com/JuliaDynamics/DynamicalSystems.jl) | 966 | 🟢 beginner | 2026-08-18 | [📘 guide](https://github.com/JuliaDynamics/DynamicalSystems.jl/blob/HEAD/CONTRIBUTING.md) |
 | [Functional equivalents missing for some layers](https://github.com/FluxML/Flux.jl/issues/2013) 💬 4 | [FluxML/Flux.jl](https://github.com/FluxML/Flux.jl) | 4.8k | 🟢 beginner | 2026-08-12 | [📘 guide](https://github.com/FluxML/Flux.jl/blob/HEAD/CONTRIBUTING.md) |
 | [AMR Roadmap](https://github.com/Ferrite-FEM/Ferrite.jl/issues/1456) | [Ferrite-FEM/Ferrite.jl](https://github.com/Ferrite-FEM/Ferrite.jl) | 460 | 🟡 help wanted | 2026-08-05 | [📘 guide](https://github.com/Ferrite-FEM/Ferrite.jl/blob/HEAD/CONTRIBUTING.md) |
 | [Things Ferrite might need for good contact algorithms to be built ontop of it](https://github.com/Ferrite-FEM/Ferrite.jl/issues/1458) | [Ferrite-FEM/Ferrite.jl](https://github.com/Ferrite-FEM/Ferrite.jl) | 460 | 🟡 help wanted | 2026-08-05 | [📘 guide](https://github.com/Ferrite-FEM/Ferrite.jl/blob/HEAD/CONTRIBUTING.md) |
 | [Solve buckling problem with BifurcationKit.jl](https://github.com/Ferrite-FEM/Ferrite.jl/issues/1091) 💬 1 | [Ferrite-FEM/Ferrite.jl](https://github.com/Ferrite-FEM/Ferrite.jl) | 460 | 🟡 help wanted | 2026-07-28 | [📘 guide](https://github.com/Ferrite-FEM/Ferrite.jl/blob/HEAD/CONTRIBUTING.md) |
 | [More refined handling of (top-level) semicolons](https://github.com/JuliaEditorSupport/JuliaFormatter.jl/issues/1239) 💬 1 | [JuliaEditorSupport/JuliaFormatter.jl](https://github.com/JuliaEditorSupport/JuliaFormatter.jl) | 652 | 🟢 beginner | 2026-07-26 |  |
+| [CI job to push automated fixes to PRs](https://github.com/JuliaDocs/Documenter.jl/issues/2229) 💬 6 | [JuliaDocs/Documenter.jl](https://github.com/JuliaDocs/Documenter.jl) | 925 | 🟢 beginner | 2026-07-23 | 🤖 disclose AI use |
 | [API for Hessian](https://github.com/EnzymeAD/Enzyme.jl/issues/1495) 💬 3 | [EnzymeAD/Enzyme.jl](https://github.com/EnzymeAD/Enzyme.jl) | 597 | 🟢 beginner | 2026-07-20 | [📘 guide](https://github.com/EnzymeAD/Enzyme.jl/blob/HEAD/CONTRIBUTING.md) |
+| [Some Projects that are Available for Future Work](https://github.com/QuantEcon/QuantEcon.jl/issues/83) 💬 16 | [QuantEcon/QuantEcon.jl](https://github.com/QuantEcon/QuantEcon.jl) | 559 | 🟡 help wanted | 2026-07-15 |  |

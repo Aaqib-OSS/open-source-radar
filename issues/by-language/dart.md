@@ -1,10 +1,10 @@
 # Dart issues
 
-**76** open issues (23 labeled for beginners) across **30** active Dart projects.
+**83** open issues (26 labeled for beginners) across **37** active Dart projects.
 
 [Dart quickstart](../../languages/dart.md) · [RSS feed](https://radar.tanbirramim.com/feeds/dart.xml)
 
-> Updated automatically on **2027-01-01 14:45 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2027-01-01 16:10 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://radar.tanbirramim.com/). New here? Start with the [guide](../../guide/README.md).
 
@@ -49,6 +49,7 @@
 | [Merge app filter and sort options into one](https://github.com/ImranR98/Obtainium/issues/2355) 💬 1 | [ImranR98/Obtainium](https://github.com/ImranR98/Obtainium) | 23.4k | 🟢 beginner | 2026-11-27 | 📄 AI policy · [📘 guide](https://github.com/ImranR98/Obtainium/blob/HEAD/docs/CONTRIBUTING.md) |
 | [Add keyboard shortcut overlay to DevTools](https://github.com/flutter/devtools/issues/1608) 💬 7 | [flutter/devtools](https://github.com/flutter/devtools) | 1.7k | 🟢 beginner | 2026-11-25 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/flutter/devtools/blob/HEAD/CONTRIBUTING.md) |
 | [اتصال](https://github.com/bia-pain-bache/BPB-VPN/issues/3) 💬 5 | [bia-pain-bache/BPB-VPN](https://github.com/bia-pain-bache/BPB-VPN) | 622 | 🟡 help wanted | 2026-11-25 |  |
+| [\[bug/core\] cache function auto test support](https://github.com/DUpdateSystem/UpgradeAll/issues/269) 💬 5 | [DUpdateSystem/UpgradeAll](https://github.com/DUpdateSystem/UpgradeAll) | 1.4k | 🟡 help wanted | 2026-11-24 |  |
 | [\[FEAT\] - Online synchronization](https://github.com/flow-mn/flow/issues/93) 💬 5 | [flow-mn/flow](https://github.com/flow-mn/flow) | 543 | 🟡 help wanted | 2026-11-21 | 📄 AI policy · [📘 guide](https://github.com/flow-mn/flow/blob/HEAD/CONTRIBUTING.md) |
 | [Modified Bloomee build published on Google Play as BitChord with ads (no source code offered)](https://github.com/HemantKArya/BloomeeTunes/issues/499) 💬 3 | [HemantKArya/BloomeeTunes](https://github.com/HemantKArya/BloomeeTunes) | 2.4k | 🟡 help wanted | 2026-11-19 | [📘 guide](https://github.com/HemantKArya/BloomeeTunes/blob/HEAD/CONTRIBUTING.md) |
 | [Renderflex overflow on the inspector screen hover card](https://github.com/flutter/devtools/issues/5514) 💬 1 | [flutter/devtools](https://github.com/flutter/devtools) | 1.7k | 🟡 help wanted | 2026-11-19 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/flutter/devtools/blob/HEAD/CONTRIBUTING.md) |
@@ -60,6 +61,7 @@
 | [\[FEAT\] Add transactions from incoming SMS](https://github.com/flow-mn/flow/issues/673) 💬 7 | [flow-mn/flow](https://github.com/flow-mn/flow) | 543 | 🟡 help wanted | 2026-11-14 | 📄 AI policy · [📘 guide](https://github.com/flow-mn/flow/blob/HEAD/CONTRIBUTING.md) |
 | [\[Flatpak\] Auth: Failed to launch: libsecret_error: Failed to unlock the keyring](https://github.com/ente/ente/issues/6564) 💬 7 | [ente/ente](https://github.com/ente/ente) | 31.5k | 🟡 help wanted | 2026-11-12 | [📘 guide](https://github.com/ente/ente/blob/HEAD/CONTRIBUTING.md) |
 | [Add quick stats on the % of NOVA 4 products in a list](https://github.com/openfoodfacts/smooth-app/issues/6274) 💬 14 | [openfoodfacts/smooth-app](https://github.com/openfoodfacts/smooth-app) | 1.5k | 🟢 beginner | 2026-11-11 | [📘 guide](https://github.com/openfoodfacts/smooth-app/blob/HEAD/CONTRIBUTING.md) |
+| [Add WiFi password share with QR-Code](https://github.com/cogwheel0/luci-mobile/issues/37) 💬 2 | [cogwheel0/luci-mobile](https://github.com/cogwheel0/luci-mobile) | 784 | 🟢 beginner | 2026-11-11 | [📘 guide](https://github.com/cogwheel0/luci-mobile/blob/HEAD/CONTRIBUTING.md) |
 | [添加课程信息时选择时间有点难操作](https://github.com/BenderBlog/traintime_pda/issues/219) 💬 6 | [BenderBlog/traintime_pda](https://github.com/BenderBlog/traintime_pda) | 371 | 🟡 help wanted | 2026-11-05 |  |
 | [App Crashes while Scrolling Broadcast Carousel](https://github.com/lichess-org/mobile/issues/1769) 💬 2 | [lichess-org/mobile](https://github.com/lichess-org/mobile) | 2.8k | 🟡 help wanted | 2026-11-02 | 🤖 disclose AI use · [📘 guide](https://github.com/lichess-org/mobile/blob/HEAD/CONTRIBUTING.md) |
 | [idea: 'React Native' support](https://github.com/arxdeus/xcross/issues/21) 💬 2 | [arxdeus/xcross](https://github.com/arxdeus/xcross) | 315 | 🟢 beginner | 2026-10-30 |  |
@@ -81,10 +83,15 @@
 | [XDYou 2.0.0 开发计划](https://github.com/BenderBlog/traintime_pda/issues/164) | [BenderBlog/traintime_pda](https://github.com/BenderBlog/traintime_pda) | 371 | 🟡 help wanted | 2026-10-02 |  |
 | [feat: 用户自定义日程再次允许按照周次重复](https://github.com/BenderBlog/traintime_pda/issues/202) | [BenderBlog/traintime_pda](https://github.com/BenderBlog/traintime_pda) | 371 | 🟡 help wanted | 2026-10-02 |  |
 | [Generate Dart extensions from Kotlin extension methods](https://github.com/dart-lang/native/issues/670) 💬 2 | [dart-lang/native](https://github.com/dart-lang/native) | 280 | 🟢 beginner | 2026-09-30 | 📄 AI policy · ✍️ CLA · [📘 guide](https://github.com/dart-lang/native/blob/HEAD/CONTRIBUTING.md) |
+| [Create a utility that can convert SystemVerilog modules into ROHD](https://github.com/intel/rohd/issues/100) 💬 2 | [intel/rohd](https://github.com/intel/rohd) | 502 | 🟡 help wanted | 2026-09-29 | [📘 guide](https://github.com/intel/rohd/blob/HEAD/CONTRIBUTING.md) |
+| [Add more languages](https://github.com/ferraridamiano/ConverterNOW/issues/2) 💬 10 | [ferraridamiano/ConverterNOW](https://github.com/ferraridamiano/ConverterNOW) | 647 | 🟡 help wanted | 2026-09-16 | [📘 guide](https://github.com/ferraridamiano/ConverterNOW/blob/HEAD/CONTRIBUTING.md) |
 | [\[Feature Request\] Support range versions](https://github.com/btwld/fvm/issues/751) 💬 1 | [btwld/fvm](https://github.com/btwld/fvm) | 5.5k | 🟡 help wanted | 2026-09-08 |  |
 | [Migration guide Firebase to Serverpod](https://github.com/serverpod/serverpod/issues/3337) 💬 8 | [serverpod/serverpod](https://github.com/serverpod/serverpod) | 3.3k | 🟢 beginner | 2026-09-07 | [📘 guide](https://github.com/serverpod/serverpod/blob/HEAD/CONTRIBUTING.md) |
 | [\[Bug\] When drag and dropping contact to Bcc, the field isn't highlighted](https://github.com/linagora/tmail-flutter/issues/3074) 💬 1 | [linagora/tmail-flutter](https://github.com/linagora/tmail-flutter) | 678 | 🟢 beginner | 2026-08-29 |  |
+| [\[Feature\] New icons set](https://github.com/RIP-Comm/sossoldi/issues/535) 💬 1 | [RIP-Comm/sossoldi](https://github.com/RIP-Comm/sossoldi) | 1.4k | 🟢 beginner | 2026-08-27 |  |
 | [Joplin integration](https://github.com/LinwoodDev/Butterfly/issues/253) 💬 3 | [LinwoodDev/Butterfly](https://github.com/LinwoodDev/Butterfly) | 2.2k | 🟢 beginner | 2026-08-23 | [📘 guide](https://github.com/LinwoodDev/Butterfly/blob/HEAD/CONTRIBUTING.md) |
-| [iOS版本播放界面侧滑返回](https://github.com/Predidit/Kazumi/issues/2427) | [Predidit/Kazumi](https://github.com/Predidit/Kazumi) | 47.4k | 🟡 help wanted | 2026-08-04 |  |
+| [Refresh button for manage application page](https://github.com/ubuntu/app-center/issues/2027) | [ubuntu/app-center](https://github.com/ubuntu/app-center) | 955 | 🟢 beginner | 2026-08-17 | ✍️ CLA · [📘 guide](https://github.com/ubuntu/app-center/blob/HEAD/CONTRIBUTING.md) |
+| [iOS版本播放界面侧滑返回](https://github.com/Predidit/Kazumi/issues/2427) | [Predidit/Kazumi](https://github.com/Predidit/Kazumi) | 47.5k | 🟡 help wanted | 2026-08-04 |  |
 | [gif 动态图打开后不会动态显示](https://github.com/fregie/pho/issues/28) 💬 1 | [fregie/pho](https://github.com/fregie/pho) | 1.2k | 🟢 beginner | 2026-07-29 | [📘 guide](https://github.com/fregie/pho/blob/HEAD/CONTRIBUTING.md) |
 | [希望可以加入收藏功能](https://github.com/fregie/pho/issues/5) 💬 1 | [fregie/pho](https://github.com/fregie/pho) | 1.2k | 🟢 beginner | 2026-07-29 | [📘 guide](https://github.com/fregie/pho/blob/HEAD/CONTRIBUTING.md) |
+| [Creation of duplicate nodes](https://github.com/Zverik/every_door/issues/605) 💬 24 | [Zverik/every_door](https://github.com/Zverik/every_door) | 573 | 🟡 help wanted | 2026-07-20 |  |

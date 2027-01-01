@@ -17263,6 +17263,18 @@
     "files": [],
     "scanned_at": "2026-10-25T19:50:55+00:00"
   },
+  "alphadl/mesh-repair-mcp": {
+    "ai": "none",
+    "ai_file": null,
+    "cla": false,
+    "dco": false,
+    "files": [
+      ".github/pull_request_template.md",
+      "CONTRIBUTING.md"
+    ],
+    "guide": "https://github.com/alphadl/mesh-repair-mcp/blob/HEAD/CONTRIBUTING.md",
+    "scanned_at": "2027-01-01T15:48:16+00:00"
+  },
   "alshedivat/al-folio": {
     "ai": "none",
     "ai_file": null,
@@ -26605,6 +26617,18 @@
     ],
     "guide": "https://github.com/dota2modmanager/dota2-mod-manager/blob/HEAD/CONTRIBUTING.md",
     "scanned_at": "2026-12-27T22:06:28+00:00"
+  },
+  "dotansimha/graphql-code-generator": {
+    "ai": "none",
+    "ai_file": null,
+    "cla": false,
+    "dco": false,
+    "files": [
+      ".github/PULL_REQUEST_TEMPLATE.md",
+      "AGENTS.md"
+    ],
+    "guide": null,
+    "scanned_at": "2027-01-01T15:48:16+00:00"
   },
   "dotnet-script/dotnet-script": {
     "ai": "none",
@@ -64253,6 +64277,18 @@
     ],
     "guide": "https://github.com/winesapOS/winesapOS/blob/HEAD/CONTRIBUTING.md",
     "scanned_at": "2026-12-25T20:14:56+00:00"
+  },
+  "wingfoil-io/wingfoil": {
+    "ai": "none",
+    "ai_file": null,
+    "cla": false,
+    "dco": false,
+    "files": [
+      ".github/pull_request_template.md",
+      "CONTRIBUTING.md"
+    ],
+    "guide": "https://github.com/wingfoil-io/wingfoil/blob/HEAD/CONTRIBUTING.md",
+    "scanned_at": "2027-01-01T15:48:16+00:00"
   },
   "winstonjs/winston": {
     "ai": "none",

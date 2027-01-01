@@ -1,10 +1,10 @@
 # Haskell issues
 
-**49** open issues (21 labeled for beginners) across **6** active Haskell projects.
+**51** open issues (22 labeled for beginners) across **8** active Haskell projects.
 
 [Haskell quickstart](../../languages/haskell.md) · [RSS feed](https://radar.tanbirramim.com/feeds/haskell.xml)
 
-> Updated automatically on **2027-01-01 14:45 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2027-01-01 16:10 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://radar.tanbirramim.com/). New here? Start with the [guide](../../guide/README.md).
 
@@ -50,6 +50,8 @@
 | [Add tooltips](https://github.com/LambdaHack/LambdaHack/issues/43) 💬 5 | [LambdaHack/LambdaHack](https://github.com/LambdaHack/LambdaHack) | 664 | 🟡 help wanted | 2026-11-24 |  |
 | [Make equipment capacity a stat, not a hardwired constant](https://github.com/LambdaHack/LambdaHack/issues/218) 💬 1 | [LambdaHack/LambdaHack](https://github.com/LambdaHack/LambdaHack) | 664 | 🟡 help wanted | 2026-11-24 |  |
 | [In the actor skills menu, display the list of all active bonuses/maluses for each skill](https://github.com/LambdaHack/LambdaHack/issues/163) 💬 1 | [LambdaHack/LambdaHack](https://github.com/LambdaHack/LambdaHack) | 664 | 🟡 help wanted | 2026-11-24 |  |
+| [Resurrecting the MySQL backend](https://github.com/haskell-beam/beam/issues/822) 💬 6 | [haskell-beam/beam](https://github.com/haskell-beam/beam) | 641 | 🟡 help wanted | 2026-11-10 |  |
+| [Output to STDOUT blocks reporting to STDERR](https://github.com/gren-lang/compiler/issues/388) 💬 1 | [gren-lang/compiler](https://github.com/gren-lang/compiler) | 512 | 🟢 beginner | 2026-10-23 | [📘 guide](https://github.com/gren-lang/compiler/blob/HEAD/CONTRIBUTING.md) |
 | ['(all-but-last '())' aborts the compiler](https://github.com/carp-lang/Carp/issues/1605) | [carp-lang/Carp](https://github.com/carp-lang/Carp) | 6.1k | 🟢 beginner | 2026-10-21 |  |
 | [Encourage using mutual/forward declarations over interleaved mutual](https://github.com/agda/agda/issues/8018) 💬 2 | [agda/agda](https://github.com/agda/agda) | 3k | 🟡 help wanted | 2026-10-21 | [📘 guide](https://github.com/agda/agda/blob/HEAD/CONTRIBUTING.md) |
 | [New-pipeline: use Parlaylib allocator on Windows](https://github.com/AccelerateHS/accelerate/issues/576) 💬 3 | [AccelerateHS/accelerate](https://github.com/AccelerateHS/accelerate) | 1k | 🟡 help wanted | 2026-10-06 |  |

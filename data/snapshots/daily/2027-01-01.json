@@ -1,9 +1,9 @@
 {
  "day": "2027-01-01",
- "scans": 1,
- "free": 2544,
- "became_free": 72,
- "left": 125,
+ "scans": 2,
+ "free": 2736,
+ "became_free": 88,
+ "left": 146,
  "left_hours": [
   15,
   15,
@@ -60,11 +60,21 @@
   15,
   15,
   15,
-  15
+  15,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  1,
+  17,
+  97,
+  40
  ],
- "left_unknown_start": 69,
+ "left_unknown_start": 80,
  "aged_out": 1,
- "project_added": 156,
+ "project_added": 353,
  "project_dropped": 26,
- "last_scan": "2027-01-01T14:45Z"
+ "last_scan": "2027-01-01T16:10Z"
 }
