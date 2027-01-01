@@ -4,7 +4,7 @@
 
 [Haskell quickstart](../../languages/haskell.md) · [RSS feed](https://radar.tanbirramim.com/feeds/haskell.xml)
 
-> Updated automatically on **2026-12-31 23:35 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2027-01-01 14:45 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://radar.tanbirramim.com/). New here? Start with the [guide](../../guide/README.md).
 
@@ -12,6 +12,7 @@
 
 | Issue | Repository | Stars | Level | Updated | Notes |
 | --- | --- | ---: | --- | --- | --- |
+| [Add an Apache Ossie model to hydra-ext](https://github.com/CategoricalData/hydra/issues/962) 💬 1 | [CategoricalData/hydra](https://github.com/CategoricalData/hydra) | 225 | 🟢 beginner | 2027-01-01 | [📘 guide](https://github.com/CategoricalData/hydra/blob/HEAD/CONTRIBUTING.md) |
 | [Moving BigBorderlessWindow and ModeChange windows between monitors causes rendering and display issues](https://github.com/LambdaHack/LambdaHack/issues/310) 💬 3 | [LambdaHack/LambdaHack](https://github.com/LambdaHack/LambdaHack) | 664 | 🟡 help wanted | 2026-12-31 |  |
 | [Stale contestation deadline after 'EventLogRotated' in hydra-tui](https://github.com/cardano-scaling/hydra/issues/2643) 💬 1 | [cardano-scaling/hydra](https://github.com/cardano-scaling/hydra) | 339 | 🟢 beginner | 2026-12-28 | [📘 guide](https://github.com/cardano-scaling/hydra/blob/HEAD/CONTRIBUTING.md) |
 | [Spike: a Lean 4 kernel checker written in Hydra, run in the Lean Kernel Arena from several hosts](https://github.com/CategoricalData/hydra/issues/1064) | [CategoricalData/hydra](https://github.com/CategoricalData/hydra) | 225 | 🟡 help wanted | 2026-12-26 | [📘 guide](https://github.com/CategoricalData/hydra/blob/HEAD/CONTRIBUTING.md) |
@@ -21,7 +22,6 @@
 | ['assert-exit' takes a crash for exit code 0](https://github.com/carp-lang/Carp/issues/1631) | [carp-lang/Carp](https://github.com/carp-lang/Carp) | 6.1k | 🟢 beginner | 2026-12-24 |  |
 | ['GLFW.carp' uses undeclared types, and its timer functions can return anything](https://github.com/carp-lang/Carp/issues/1630) | [carp-lang/Carp](https://github.com/carp-lang/Carp) | 6.1k | 🟢 beginner | 2026-12-24 |  |
 | ['current-file' fails outside files](https://github.com/carp-lang/Carp/issues/1601) | [carp-lang/Carp](https://github.com/carp-lang/Carp) | 6.1k | 🟢 beginner | 2026-12-24 |  |
-| [Add an Apache Ossie model to hydra-ext](https://github.com/CategoricalData/hydra/issues/962) | [CategoricalData/hydra](https://github.com/CategoricalData/hydra) | 225 | 🟢 beginner | 2026-12-20 | [📘 guide](https://github.com/CategoricalData/hydra/blob/HEAD/CONTRIBUTING.md) |
 | [Add a LinkML model to hydra-ext](https://github.com/CategoricalData/hydra/issues/978) | [CategoricalData/hydra](https://github.com/CategoricalData/hydra) | 225 | 🟢 beginner | 2026-12-20 | [📘 guide](https://github.com/CategoricalData/hydra/blob/HEAD/CONTRIBUTING.md) |
 | [HTML and CSS models and printers](https://github.com/CategoricalData/hydra/issues/953) 💬 5 | [CategoricalData/hydra](https://github.com/CategoricalData/hydra) | 225 | 🟡 help wanted | 2026-12-18 | [📘 guide](https://github.com/CategoricalData/hydra/blob/HEAD/CONTRIBUTING.md) |
 | [Emacs mode: support emacs' own highlighting schema](https://github.com/agda/agda/issues/3321) 💬 4 | [agda/agda](https://github.com/agda/agda) | 3k | 🟡 help wanted | 2026-12-10 | [📘 guide](https://github.com/agda/agda/blob/HEAD/CONTRIBUTING.md) |
