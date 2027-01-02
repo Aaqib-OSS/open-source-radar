@@ -1,10 +1,10 @@
 # Julia issues
 
-**51** open issues (30 labeled for beginners) across **17** active Julia projects.
+**57** open issues (32 labeled for beginners) across **23** active Julia projects.
 
 [Julia quickstart](../../languages/julia.md) · [RSS feed](https://radar.tanbirramim.com/feeds/julia.xml)
 
-> Updated automatically on **2027-01-01 23:55 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2027-01-02 01:38 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://radar.tanbirramim.com/). New here? Start with the [guide](../../guide/README.md).
 
@@ -23,6 +23,7 @@
 | [Reduce precompile, load time, and TTFX for documented SciMLSensitivity workflows](https://github.com/SciML/SciMLSensitivity.jl/issues/1778) 💬 3 | [SciML/SciMLSensitivity.jl](https://github.com/SciML/SciMLSensitivity.jl) | 401 | 🟡 help wanted | 2027-01-01 |  |
 | [SplitFunction w/ Zygote: UndefRefError](https://github.com/SciML/SciMLSensitivity.jl/issues/1090) 💬 3 | [SciML/SciMLSensitivity.jl](https://github.com/SciML/SciMLSensitivity.jl) | 401 | 🟢 beginner | 2027-01-01 |  |
 | [Large error when integrating around point of discontinuity](https://github.com/SciML/Integrals.jl/issues/269) 💬 3 | [SciML/Integrals.jl](https://github.com/SciML/Integrals.jl) | 246 | 🟡 help wanted | 2027-01-01 |  |
+| [EdgeAlignedGrid: 2D interface conditions are not evaluated at the interface face](https://github.com/SciML/MethodOfLines.jl/issues/773) 💬 1 | [SciML/MethodOfLines.jl](https://github.com/SciML/MethodOfLines.jl) | 217 | 🟡 help wanted | 2027-01-01 |  |
 | [Describe the five-bus power flow test vector as an evaluation point](https://github.com/SciML/SciMLBenchmarks.jl/issues/2191) 💬 1 | [SciML/SciMLBenchmarks.jl](https://github.com/SciML/SciMLBenchmarks.jl) | 349 | 🟢 beginner | 2026-12-31 |  |
 | [Ellipsis slicing](https://github.com/JuliaLang/julia/issues/5405) 💬 30 | [JuliaLang/julia](https://github.com/JuliaLang/julia) | 49.4k | 🟡 help wanted | 2026-12-30 | 🤖 disclose AI use · [📘 guide](https://github.com/JuliaLang/julia/blob/HEAD/CONTRIBUTING.md) |
 | [Preserve concrete symbolic phase result types in derivative rules](https://github.com/JuliaSymbolics/Symbolics.jl/issues/2288) | [JuliaSymbolics/Symbolics.jl](https://github.com/JuliaSymbolics/Symbolics.jl) | 1.5k | 🟢 beginner | 2026-12-29 |  |
@@ -35,6 +36,7 @@
 | [Add devdocs for important internal functions](https://github.com/FluxML/Zygote.jl/issues/1274) 💬 3 | [FluxML/Zygote.jl](https://github.com/FluxML/Zygote.jl) | 1.6k | 🟢 beginner | 2026-12-25 |  |
 | [Add a 'BVHTree' field to 'GeoTable'](https://github.com/JuliaEarth/GeoStats.jl/issues/606) 💬 2 | [JuliaEarth/GeoStats.jl](https://github.com/JuliaEarth/GeoStats.jl) | 598 | 🟡 help wanted | 2026-12-15 | [📘 guide](https://github.com/JuliaEarth/GeoStats.jl/blob/HEAD/CONTRIBUTING.md) |
 | [Implement '@formula' support in 'Kriging' model](https://github.com/JuliaEarth/GeoStats.jl/issues/573) 💬 2 | [JuliaEarth/GeoStats.jl](https://github.com/JuliaEarth/GeoStats.jl) | 598 | 🟡 help wanted | 2026-12-01 | [📘 guide](https://github.com/JuliaEarth/GeoStats.jl/blob/HEAD/CONTRIBUTING.md) |
+| [(Dual) Start Values](https://github.com/infiniteopt/InfiniteOpt.jl/issues/134) 💬 3 | [infiniteopt/InfiniteOpt.jl](https://github.com/infiniteopt/InfiniteOpt.jl) | 337 | 🟢 beginner | 2026-11-24 | [📘 guide](https://github.com/infiniteopt/InfiniteOpt.jl/blob/HEAD/CONTRIBUTING.md) |
 | [FR: Random sampler for 'Iterators.ProductIterator'](https://github.com/JuliaLang/julia/issues/43266) 💬 5 | [JuliaLang/julia](https://github.com/JuliaLang/julia) | 49.4k | 🟢 beginner | 2026-11-13 | 🤖 disclose AI use · [📘 guide](https://github.com/JuliaLang/julia/blob/HEAD/CONTRIBUTING.md) |
 | [Explicitly document the 'missing' behavior for all functions that handle 'missing' values](https://github.com/JuliaLang/julia/issues/45142) 💬 4 | [JuliaLang/julia](https://github.com/JuliaLang/julia) | 49.4k | 🟢 beginner | 2026-11-13 | 🤖 disclose AI use · [📘 guide](https://github.com/JuliaLang/julia/blob/HEAD/CONTRIBUTING.md) |
 | [Option for whitespace surrounding parenthesis/brackets?](https://github.com/JuliaEditorSupport/JuliaFormatter.jl/issues/1084) 💬 2 | [JuliaEditorSupport/JuliaFormatter.jl](https://github.com/JuliaEditorSupport/JuliaFormatter.jl) | 652 | 🟢 beginner | 2026-11-10 |  |
@@ -55,8 +57,12 @@
 | [ComplexF32 eigen can return 'NaN' unexpectedly](https://github.com/JuliaGPU/CUDA.jl/issues/2186) 💬 2 | [JuliaGPU/CUDA.jl](https://github.com/JuliaGPU/CUDA.jl) | 1.4k | 🟡 help wanted | 2026-10-19 |  |
 | [CUSPARSE: Float16 sparse arrays fail on arithmetic of opposite transpositions](https://github.com/JuliaGPU/CUDA.jl/issues/2284) | [JuliaGPU/CUDA.jl](https://github.com/JuliaGPU/CUDA.jl) | 1.4k | 🟡 help wanted | 2026-10-19 |  |
 | [Base.stack is underperforming.](https://github.com/JuliaGPU/CUDA.jl/issues/2248) 💬 2 | [JuliaGPU/CUDA.jl](https://github.com/JuliaGPU/CUDA.jl) | 1.4k | 🟢 beginner | 2026-10-19 |  |
+| [Matrix multiplication by static matrix](https://github.com/JuliaGPU/GPUArrays.jl/issues/432) 💬 5 | [JuliaGPU/GPUArrays.jl](https://github.com/JuliaGPU/GPUArrays.jl) | 464 | 🟡 help wanted | 2026-10-19 |  |
+| [color conversion causes error on nvidia GPU's](https://github.com/JuliaGraphics/Colors.jl/issues/587) 💬 5 | [JuliaGraphics/Colors.jl](https://github.com/JuliaGraphics/Colors.jl) | 227 | 🟡 help wanted | 2026-10-05 |  |
 | [Missing Rmath derivatives](https://github.com/EnzymeAD/Enzyme.jl/issues/1620) 💬 2 | [EnzymeAD/Enzyme.jl](https://github.com/EnzymeAD/Enzyme.jl) | 597 | 🟡 help wanted | 2026-09-14 | [📘 guide](https://github.com/EnzymeAD/Enzyme.jl/blob/HEAD/CONTRIBUTING.md) |
 | [Can't turn off range and indexing parentheses](https://github.com/JuliaEditorSupport/JuliaFormatter.jl/issues/877) 💬 1 | [JuliaEditorSupport/JuliaFormatter.jl](https://github.com/JuliaEditorSupport/JuliaFormatter.jl) | 652 | 🟢 beginner | 2026-09-10 |  |
+| [Remove direct access to compute graph nodes to get full interactivity](https://github.com/JuliaGeometry/Meshes.jl/issues/1371) 💬 1 | [JuliaGeometry/Meshes.jl](https://github.com/JuliaGeometry/Meshes.jl) | 476 | 🟡 help wanted | 2026-08-21 |  |
+| [Create DynamicInjectors for HVDC converters](https://github.com/Sienna-Platform/PowerSystems.jl/issues/951) | [Sienna-Platform/PowerSystems.jl](https://github.com/Sienna-Platform/PowerSystems.jl) | 377 | 🟢 beginner | 2026-08-17 | ✍️ CLA · [📘 guide](https://github.com/Sienna-Platform/PowerSystems.jl/blob/HEAD/CONTRIBUTING.md) |
 | [Functional equivalents missing for some layers](https://github.com/FluxML/Flux.jl/issues/2013) 💬 4 | [FluxML/Flux.jl](https://github.com/FluxML/Flux.jl) | 4.8k | 🟢 beginner | 2026-08-12 | [📘 guide](https://github.com/FluxML/Flux.jl/blob/HEAD/CONTRIBUTING.md) |
 | [AMR Roadmap](https://github.com/Ferrite-FEM/Ferrite.jl/issues/1456) | [Ferrite-FEM/Ferrite.jl](https://github.com/Ferrite-FEM/Ferrite.jl) | 460 | 🟡 help wanted | 2026-08-05 | [📘 guide](https://github.com/Ferrite-FEM/Ferrite.jl/blob/HEAD/CONTRIBUTING.md) |
 | [Things Ferrite might need for good contact algorithms to be built ontop of it](https://github.com/Ferrite-FEM/Ferrite.jl/issues/1458) | [Ferrite-FEM/Ferrite.jl](https://github.com/Ferrite-FEM/Ferrite.jl) | 460 | 🟡 help wanted | 2026-08-05 | [📘 guide](https://github.com/Ferrite-FEM/Ferrite.jl/blob/HEAD/CONTRIBUTING.md) |

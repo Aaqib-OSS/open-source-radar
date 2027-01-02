@@ -1,10 +1,10 @@
 # Clojure issues
 
-**18** open issues (16 labeled for beginners) across **5** active Clojure projects.
+**17** open issues (15 labeled for beginners) across **5** active Clojure projects.
 
 [Clojure quickstart](../../languages/clojure.md) · [RSS feed](https://radar.tanbirramim.com/feeds/clojure.xml)
 
-> Updated automatically on **2027-01-01 23:55 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2027-01-02 01:38 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://radar.tanbirramim.com/). New here? Start with the [guide](../../guide/README.md).
 
@@ -29,4 +29,3 @@
 | [Queries doesnt respect styled CSS tags](https://github.com/logseq/logseq/issues/6060) 💬 2 | [logseq/logseq](https://github.com/logseq/logseq) | 46.1k | 🟢 beginner | 2026-09-06 | ✍️ CLA · [📘 guide](https://github.com/logseq/logseq/blob/HEAD/CONTRIBUTING.md) |
 | [Block embed doesn't contain block references info (number of instances)](https://github.com/logseq/logseq/issues/8489) 💬 3 | [logseq/logseq](https://github.com/logseq/logseq) | 46.1k | 🟢 beginner | 2026-08-01 | ✍️ CLA · [📘 guide](https://github.com/logseq/logseq/blob/HEAD/CONTRIBUTING.md) |
 | [Migrate 'locale' and 'is_qbnewb' columns in 'core_user' table to User-local settings](https://github.com/metabase/metabase/issues/20604) 💬 4 | [metabase/metabase](https://github.com/metabase/metabase) | 51.2k | 🟢 beginner | 2026-07-27 | ✍️ CLA · [📘 guide](https://github.com/metabase/metabase/blob/HEAD/docs/CONTRIBUTING.md) |
-| [Default settings](https://github.com/mtgred/netrunner/issues/7403) 💬 2 | [mtgred/netrunner](https://github.com/mtgred/netrunner) | 993 | 🟢 beginner | 2026-07-17 | ⚠️ AI restricted · [📘 guide](https://github.com/mtgred/netrunner/blob/HEAD/CONTRIBUTING.md) |

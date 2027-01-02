@@ -1,0 +1,210 @@
+{
+  "based_on": "2027-01-02T01:31:56+00:00",
+  "checked_at": "2027-01-02T01:38:17+00:00",
+  "taken": {
+    "Ade-Adeleke/judge-checker#104": {
+      "reason": "claimed",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "CleverRaven/Cataclysm-DDA#69652": {
+      "reason": "other",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "F3-Nation/f3-nation#2665": {
+      "reason": "pr",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "Flagsmith/flagsmith#4239": {
+      "reason": "other",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "Free-TV/IPTV#211": {
+      "reason": "claimed",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "GoogleContainerTools/skaffold#4785": {
+      "reason": "claimed",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "LearningCircuit/local-deep-research#1504": {
+      "reason": "other",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "LeoBernazzoli/co-op#1020": {
+      "reason": "pr",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "LeoBernazzoli/co-op#1032": {
+      "reason": "closed",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "PrivateBin/PrivateBin#1608": {
+      "reason": "claimed",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "ProjectPhysX/FluidX3D#8": {
+      "reason": "other",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "StarTrail-org/LEANN#15": {
+      "reason": "claimed",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "SuanmoSuanyangTechnology/MemoryBear#2921": {
+      "reason": "claimed",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "WordPress/wordpress-playground#609": {
+      "reason": "pr",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "agent-substrate/substrate#1647": {
+      "reason": "other",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "alphadl/mesh-repair-mcp#26": {
+      "reason": "pr",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "bloomberg/memray#557": {
+      "reason": "claimed",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "eclipse-sumo/sumo#6315": {
+      "reason": "claimed",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "flxzt/rnote#390": {
+      "reason": "claimed",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "freescout-help-desk/freescout#6025": {
+      "reason": "claimed",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "gomods/athens#1460": {
+      "reason": "claimed",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "graphistry/pygraphistry#3478": {
+      "reason": "pr",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "hajisensai/Fushi#6304": {
+      "reason": "claimed",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "hajisensai/Fushi#6305": {
+      "reason": "pr",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "hajisensai/Fushi#6334": {
+      "reason": "claimed",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "hajisensai/Fushi#6338": {
+      "reason": "claimed",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "hajisensai/Fushi#6339": {
+      "reason": "claimed",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "jchiatt/react-chaos#55": {
+      "reason": "pr",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "jellyfin/Swiftfin#2510": {
+      "reason": "other",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "jessolmstead/greycard#1315": {
+      "reason": "pr",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "jessolmstead/greycard#1316": {
+      "reason": "pr",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "jessolmstead/greycard#1317": {
+      "reason": "pr",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "jessolmstead/greycard#1318": {
+      "reason": "pr",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "kyverno/kyverno#19384": {
+      "reason": "claimed",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "luohoa97/cordial#770": {
+      "reason": "pr",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "microsoft/apm#1474": {
+      "reason": "claimed",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "mikf/gallery-dl#8213": {
+      "reason": "claimed",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "mockk/mockk#932": {
+      "reason": "claimed",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "mohakchakraborty2004/bloodroid-studio#22": {
+      "reason": "pr",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "mswjs/msw#2435": {
+      "reason": "claimed",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "neomjs/neo#25681": {
+      "reason": "pr",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "open-policy-agent/opa#4594": {
+      "reason": "claimed",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "openai/tart#820": {
+      "reason": "other",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "repowise-dev/repowise#8899": {
+      "reason": "claimed",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "rmax/scrapy-redis#171": {
+      "reason": "claimed",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "robotframework/robotframework#2549": {
+      "reason": "other",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "skyhook-io/radar#1657": {
+      "reason": "claimed",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "uber/h3#841": {
+      "reason": "claimed",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "uutils/findutils#1209": {
+      "reason": "pr",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "uutils/findutils#1216": {
+      "reason": "pr",
+      "since": "2027-01-02T01:38:17+00:00"
+    },
+    "walkinglabs/hands-on-modern-rl#47": {
+      "reason": "other",
+      "since": "2027-01-02T01:38:17+00:00"
+    }
+  }
+}

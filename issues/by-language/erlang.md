@@ -1,10 +1,10 @@
 # Erlang issues
 
-**10** open issues (0 labeled for beginners) across **1** active Erlang projects.
+**11** open issues (0 labeled for beginners) across **2** active Erlang projects.
 
 [Erlang quickstart](../../languages/erlang.md) · [RSS feed](https://radar.tanbirramim.com/feeds/erlang.xml)
 
-> Updated automatically on **2027-01-01 23:55 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2027-01-02 01:38 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://radar.tanbirramim.com/). New here? Start with the [guide](../../guide/README.md).
 
@@ -14,6 +14,7 @@
 | --- | --- | ---: | --- | --- | --- |
 | [Windows: a port with exit_status can lose a child's output that is still in the pipe when the child exits](https://github.com/erlang/otp/issues/12170) | [erlang/otp](https://github.com/erlang/otp) | 12.3k | 🟡 help wanted | 2026-11-16 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |
 | [code:ensure_loaded/1 answers {error,nofile} and application:load/1 "no such file or directory" when the proce…](https://github.com/erlang/otp/issues/12215) | [erlang/otp](https://github.com/erlang/otp) | 12.3k | 🟡 help wanted | 2026-11-16 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |
+| [Amazon RDS Proxy connection error](https://github.com/mysql-otp/mysql-otp/issues/197) 💬 22 | [mysql-otp/mysql-otp](https://github.com/mysql-otp/mysql-otp) | 377 | 🟡 help wanted | 2026-11-04 |  |
 | [asn1: a decoded unknown CHOICE alternative ({asn1_ExtAlt, Bytes}) cannot be encoded](https://github.com/erlang/otp/issues/11936) | [erlang/otp](https://github.com/erlang/otp) | 12.3k | 🟡 help wanted | 2026-10-26 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |
 | [asn1: BER generation shifts an unresolved formal used as an APPLICATION tag number](https://github.com/erlang/otp/issues/11861) | [erlang/otp](https://github.com/erlang/otp) | 12.3k | 🟡 help wanted | 2026-10-19 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |
 | [asn1: an outer extension marker on an intersection drops the effective size and extension bit](https://github.com/erlang/otp/issues/11859) | [erlang/otp](https://github.com/erlang/otp) | 12.3k | 🟡 help wanted | 2026-10-19 | 🔏 DCO · [📘 guide](https://github.com/erlang/otp/blob/HEAD/CONTRIBUTING.md) |

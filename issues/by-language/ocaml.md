@@ -1,10 +1,10 @@
 # OCaml issues
 
-**24** open issues (20 labeled for beginners) across **5** active OCaml projects.
+**26** open issues (20 labeled for beginners) across **7** active OCaml projects.
 
 [OCaml quickstart](../../languages/ocaml.md) · [RSS feed](https://radar.tanbirramim.com/feeds/ocaml.xml)
 
-> Updated automatically on **2027-01-01 23:55 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
+> Updated automatically on **2027-01-02 01:38 UTC**. Every issue listed here was open, unassigned and without an open or merged pull request when it was collected. Always read the issue and the project's contributing guide before you start.
 >
 > Prefer filters and search? Use the [website](https://radar.tanbirramim.com/). New here? Start with the [guide](../../guide/README.md).
 
@@ -23,6 +23,7 @@
 | [More precise float domain for 'float' and 'double'](https://github.com/goblint/analyzer/issues/919) | [goblint/analyzer](https://github.com/goblint/analyzer) | 261 | 🟢 beginner | 2026-11-11 |  |
 | [Determine list of thread wrappers & Create autotuner for it](https://github.com/goblint/analyzer/issues/1066) | [goblint/analyzer](https://github.com/goblint/analyzer) | 261 | 🟢 beginner | 2026-11-11 |  |
 | [CoqIDE input mode broken sometimes?](https://github.com/rocq-prover/rocq/issues/14501) 💬 49 | [rocq-prover/rocq](https://github.com/rocq-prover/rocq) | 5.7k | 🟡 help wanted | 2026-11-02 | 📄 AI policy · [📘 guide](https://github.com/rocq-prover/rocq/blob/HEAD/CONTRIBUTING.md) |
+| [WASM support](https://github.com/tjammer/raylib-ocaml/issues/36) 💬 7 | [tjammer/raylib-ocaml](https://github.com/tjammer/raylib-ocaml) | 272 | 🟡 help wanted | 2026-10-29 |  |
 | [Named targets](https://github.com/ocaml/dune/issues/3309) 💬 6 | [ocaml/dune](https://github.com/ocaml/dune) | 2k | 🟢 beginner | 2026-10-02 | 🔏 DCO · [📘 guide](https://github.com/ocaml/dune/blob/HEAD/CONTRIBUTING.md) |
 | [dune fmt should be able to format single files](https://github.com/ocaml/dune/issues/7287) 💬 8 | [ocaml/dune](https://github.com/ocaml/dune) | 2k | 🟢 beginner | 2026-10-02 | 🔏 DCO · [📘 guide](https://github.com/ocaml/dune/blob/HEAD/CONTRIBUTING.md) |
 | [Declare axiom compatibility and axiom classification](https://github.com/rocq-prover/rocq/issues/10617) 💬 8 | [rocq-prover/rocq](https://github.com/rocq-prover/rocq) | 5.7k | 🟢 beginner | 2026-09-14 | 📄 AI policy · [📘 guide](https://github.com/rocq-prover/rocq/blob/HEAD/CONTRIBUTING.md) |
@@ -31,6 +32,7 @@
 | [Thread analysis crashes with musl](https://github.com/goblint/analyzer/issues/825) 💬 1 | [goblint/analyzer](https://github.com/goblint/analyzer) | 261 | 🟢 beginner | 2026-08-07 |  |
 | [Fix regression tests with fortify source](https://github.com/goblint/analyzer/issues/706) 💬 1 | [goblint/analyzer](https://github.com/goblint/analyzer) | 261 | 🟢 beginner | 2026-08-07 |  |
 | [Split should handle window modalities](https://github.com/gwaithimirdain/narya/issues/130) | [gwaithimirdain/narya](https://github.com/gwaithimirdain/narya) | 342 | 🟢 beginner | 2026-07-22 | [📘 guide](https://github.com/gwaithimirdain/narya/blob/HEAD/CONTRIBUTING.md) |
+| [Umbrella: missing-property burn-down (185 standard properties)](https://github.com/davesnx/styled-ppx/issues/588) | [davesnx/styled-ppx](https://github.com/davesnx/styled-ppx) | 414 | 🟡 help wanted | 2026-07-21 | [📘 guide](https://github.com/davesnx/styled-ppx/blob/HEAD/CONTRIBUTING.md) |
 | [Race Reporting: Employ Dominance Elimination](https://github.com/goblint/analyzer/issues/2074) | [goblint/analyzer](https://github.com/goblint/analyzer) | 261 | 🟢 beginner | 2026-07-16 |  |
 | ["show preprocessed file" doesn't work with esy](https://github.com/ocamllabs/vscode-ocaml-platform/issues/728) 💬 2 | [ocamllabs/vscode-ocaml-platform](https://github.com/ocamllabs/vscode-ocaml-platform) | 388 | 🟡 help wanted | 2026-07-11 | [📘 guide](https://github.com/ocamllabs/vscode-ocaml-platform/blob/HEAD/CONTRIBUTING.md) |
 | [Running code more easily](https://github.com/ocamllabs/vscode-ocaml-platform/issues/820) 💬 2 | [ocamllabs/vscode-ocaml-platform](https://github.com/ocamllabs/vscode-ocaml-platform) | 388 | 🟡 help wanted | 2026-07-11 | [📘 guide](https://github.com/ocamllabs/vscode-ocaml-platform/blob/HEAD/CONTRIBUTING.md) |
