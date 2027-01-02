@@ -1,7 +1,7 @@
 {
  "about": "People with commits on Radar's default branch, from the GitHub API. 'photo' lists accounts whose avatar is a photo of a person (checked by eye), so the home page crowd shows real faces; everyone appears in the full wall.",
  "source": "https://api.github.com/repos/TanbirRamim/open-source-radar/contributors",
- "checked": "2027-01-01",
+ "checked": "2027-01-02",
  "owner": "TanbirRamim",
  "repo": "https://github.com/TanbirRamim/open-source-radar",
  "photo": [
@@ -68,7 +68,7 @@
  "contributors": [
   {
    "login": "TanbirRamim",
-   "contributions": 334,
+   "contributions": 338,
    "avatar": "https://avatars.githubusercontent.com/u/96797470?v=4"
   },
   {
@@ -372,6 +372,11 @@
    "avatar": "https://avatars.githubusercontent.com/u/147325657?v=4"
   },
   {
+   "login": "prajeetanga4044-beep",
+   "contributions": 2,
+   "avatar": "https://avatars.githubusercontent.com/u/376201319?v=4"
+  },
+  {
    "login": "rahul05ranjan",
    "contributions": 2,
    "avatar": "https://avatars.githubusercontent.com/u/11793455?v=4"
@@ -487,6 +492,11 @@
    "avatar": "https://avatars.githubusercontent.com/u/221595948?v=4"
   },
   {
+   "login": "ArjunPakhan",
+   "contributions": 1,
+   "avatar": "https://avatars.githubusercontent.com/u/143684758?v=4"
+  },
+  {
    "login": "arpitpatel460606",
    "contributions": 1,
    "avatar": "https://avatars.githubusercontent.com/u/284303187?v=4"
@@ -522,14 +532,29 @@
    "avatar": "https://avatars.githubusercontent.com/u/224989931?v=4"
   },
   {
+   "login": "BhushanMalviya02",
+   "contributions": 1,
+   "avatar": "https://avatars.githubusercontent.com/u/215296710?v=4"
+  },
+  {
    "login": "bishaldas5112007-lang",
    "contributions": 1,
    "avatar": "https://avatars.githubusercontent.com/u/258661485?v=4"
   },
   {
+   "login": "brianundi735-cloud",
+   "contributions": 1,
+   "avatar": "https://avatars.githubusercontent.com/u/320661690?v=4"
+  },
+  {
    "login": "Brownteen18",
    "contributions": 1,
    "avatar": "https://avatars.githubusercontent.com/u/191437670?v=4"
+  },
+  {
+   "login": "bytcraftdev",
+   "contributions": 1,
+   "avatar": "https://avatars.githubusercontent.com/u/356178104?v=4"
   },
   {
    "login": "ch-yousufali",
@@ -872,11 +897,6 @@
    "avatar": "https://avatars.githubusercontent.com/u/197369441?v=4"
   },
   {
-   "login": "prajeetanga4044-beep",
-   "contributions": 1,
-   "avatar": "https://avatars.githubusercontent.com/u/376201319?v=4"
-  },
-  {
    "login": "prajnak1",
    "contributions": 1,
    "avatar": "https://avatars.githubusercontent.com/u/126357555?v=4"
@@ -1104,13 +1124,13 @@
  ],
  "stats": {
   "source": "GitHub API, merged pull requests on TanbirRamim/open-source-radar; outside = author is not the owner or a bot",
-  "as_of": "2027-01-01",
-  "outside_contributors": 206,
-  "outside_merged_prs": 382,
+  "as_of": "2027-01-02",
+  "outside_contributors": 210,
+  "outside_merged_prs": 387,
   "median_merge_minutes": 56,
-  "p75_merge_hours": 3.1,
-  "p90_merge_hours": 15.6,
-  "share_merged_within_24h": 0.942,
+  "p75_merge_hours": 3.4,
+  "p90_merge_hours": 15.5,
+  "share_merged_within_24h": 0.943,
   "first_merge": "2026-09-15",
   "last_merge": "2027-01-01",
   "outside_merged_prs_per_month": {
@@ -1118,17 +1138,47 @@
    "2026-10": 106,
    "2026-11": 57,
    "2026-12": 210,
-   "2027-01": 3
+   "2027-01": 8
   },
   "new_outside_contributors_per_month": {
    "2026-09": 6,
    "2026-10": 76,
    "2026-11": 32,
    "2026-12": 89,
-   "2027-01": 3
+   "2027-01": 7
   }
  },
  "recent_merged": [
+  {
+   "number": 1139,
+   "title": "Add Brazilian Portuguese For You translations",
+   "login": "prajeetanga4044-beep",
+   "merged_at": "2027-01-01T23:06:41Z"
+  },
+  {
+   "number": 1146,
+   "title": "test: add unit tests for last_commit_date",
+   "login": "bytcraftdev",
+   "merged_at": "2027-01-01T23:06:29Z"
+  },
+  {
+   "number": 1144,
+   "title": "Start newly tracked issues at Tracking instead of Claimed",
+   "login": "ArjunPakhan",
+   "merged_at": "2027-01-01T23:06:16Z"
+  },
+  {
+   "number": 1143,
+   "title": "docs(zh): translate chapter 4 (find an issue)",
+   "login": "BhushanMalviya02",
+   "merged_at": "2027-01-01T23:06:04Z"
+  },
+  {
+   "number": 1142,
+   "title": "docs(guide): translate 09-keep-going to Serbian.",
+   "login": "brianundi735-cloud",
+   "merged_at": "2027-01-01T23:05:31Z"
+  },
   {
    "number": 1137,
    "title": "Translate For You page into Hindi",
@@ -1338,48 +1388,9 @@
    "title": "fix: prevent iOS zoom on mobile form fields",
    "login": "badrisatyam1-ctrl",
    "merged_at": "2026-12-28T07:31:59Z"
-  },
-  {
-   "number": 1068,
-   "title": "Exclude the visible sort from the folded-filter count",
-   "login": "shivam6392",
-   "merged_at": "2026-12-28T00:05:56Z"
-  },
-  {
-   "number": 1060,
-   "title": "Give documentation issues a recommendation boost Feature/ai issue recommendations",
-   "login": "eshwarigs",
-   "merged_at": "2026-12-27T15:57:04Z"
-  },
-  {
-   "number": 1061,
-   "title": "Add newcomer readiness check next to the badge builder (#1059)",
-   "login": "xingyueweiwei",
-   "merged_at": "2026-12-27T15:57:00Z"
-  },
-  {
-   "number": 1058,
-   "title": "Show maintainers how to write a first issue with a testable outcome",
-   "login": "theworker02",
-   "merged_at": "2026-12-27T11:11:54Z"
-  },
-  {
-   "number": 1057,
-   "title": "docs: a 90-minute first-PR session kit for organisers",
-   "login": "AmmarBasha2011",
-   "merged_at": "2026-12-27T10:13:53Z"
   }
  ],
  "good_first_issues": [
-  {
-   "number": 1141,
-   "title": "Translate chapter 4 (find an issue) to Chinese",
-   "labels": [
-    "translation"
-   ],
-   "claimed": false,
-   "created_at": "2027-01-01T15:37:10Z"
-  },
   {
    "number": 1126,
    "title": "Translate chapter 8 (reviews) to Hebrew",
@@ -1397,6 +1408,15 @@
    ],
    "claimed": false,
    "created_at": "2026-12-28T17:30:27Z"
+  },
+  {
+   "number": 1016,
+   "title": "For you: checkbox to leave starred repos out of the profile",
+   "labels": [
+    "website"
+   ],
+   "claimed": false,
+   "created_at": "2026-12-25T11:41:57Z"
   },
   {
    "number": 998,
@@ -1425,34 +1445,6 @@
    ],
    "claimed": false,
    "created_at": "2026-12-19T12:57:22Z"
-  },
-  {
-   "number": 1131,
-   "title": "For you: translate the page into Brazilian Portuguese",
-   "labels": [
-    "translation",
-    "website"
-   ],
-   "claimed": true,
-   "created_at": "2026-12-31T23:01:34Z"
-  },
-  {
-   "number": 1127,
-   "title": "Translate chapter 9 (keep going) to Serbian",
-   "labels": [
-    "translation"
-   ],
-   "claimed": true,
-   "created_at": "2026-12-31T15:05:21Z"
-  },
-  {
-   "number": 1016,
-   "title": "For you: checkbox to leave starred repos out of the profile",
-   "labels": [
-    "website"
-   ],
-   "claimed": true,
-   "created_at": "2026-12-25T11:41:57Z"
   },
   {
    "number": 968,
