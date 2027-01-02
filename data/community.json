@@ -262,11 +262,6 @@
    "avatar": "https://avatars.githubusercontent.com/u/148778899?v=4"
   },
   {
-   "login": "CalibratedGhosts",
-   "contributions": 2,
-   "avatar": "https://avatars.githubusercontent.com/u/261813947?v=4"
-  },
-  {
    "login": "cc0006-coder",
    "contributions": 2,
    "avatar": "https://avatars.githubusercontent.com/u/318782208?v=4"
@@ -435,11 +430,6 @@
    "login": "aditya-shekhar-git",
    "contributions": 1,
    "avatar": "https://avatars.githubusercontent.com/u/213613789?v=4"
-  },
-  {
-   "login": "akshayjais2007-ops",
-   "contributions": 1,
-   "avatar": "https://avatars.githubusercontent.com/u/314290202?v=4"
   },
   {
    "login": "Anchal-jpg",
@@ -1125,11 +1115,11 @@
  "stats": {
   "source": "GitHub API, merged pull requests on TanbirRamim/open-source-radar; outside = author is not the owner or a bot",
   "as_of": "2027-01-02",
-  "outside_contributors": 210,
-  "outside_merged_prs": 387,
+  "outside_contributors": 208,
+  "outside_merged_prs": 384,
   "median_merge_minutes": 56,
-  "p75_merge_hours": 3.4,
-  "p90_merge_hours": 15.5,
+  "p75_merge_hours": 3.6,
+  "p90_merge_hours": 15.6,
   "share_merged_within_24h": 0.943,
   "first_merge": "2026-09-15",
   "last_merge": "2027-01-01",
@@ -1137,14 +1127,14 @@
    "2026-09": 6,
    "2026-10": 106,
    "2026-11": 57,
-   "2026-12": 210,
+   "2026-12": 207,
    "2027-01": 8
   },
   "new_outside_contributors_per_month": {
    "2026-09": 6,
    "2026-10": 76,
    "2026-11": 32,
-   "2026-12": 89,
+   "2026-12": 87,
    "2027-01": 7
   }
  },
@@ -1232,18 +1222,6 @@
    "title": "Link the session page and kit from the beginner hub",
    "login": "jamalstingray",
    "merged_at": "2026-12-31T01:00:32Z"
-  },
-  {
-   "number": 1117,
-   "title": "List bug reports that need a reproduction on the beginner hub",
-   "login": "CalibratedGhosts",
-   "merged_at": "2026-12-31T00:09:16Z"
-  },
-  {
-   "number": 1116,
-   "title": "Fix the yearly report render on CPython 3.12.3",
-   "login": "CalibratedGhosts",
-   "merged_at": "2026-12-31T00:04:11Z"
   },
   {
    "number": 1109,
@@ -1388,18 +1366,21 @@
    "title": "fix: prevent iOS zoom on mobile form fields",
    "login": "badrisatyam1-ctrl",
    "merged_at": "2026-12-28T07:31:59Z"
+  },
+  {
+   "number": 1068,
+   "title": "Exclude the visible sort from the folded-filter count",
+   "login": "shivam6392",
+   "merged_at": "2026-12-28T00:05:56Z"
+  },
+  {
+   "number": 1060,
+   "title": "Give documentation issues a recommendation boost Feature/ai issue recommendations",
+   "login": "eshwarigs",
+   "merged_at": "2026-12-27T15:57:04Z"
   }
  ],
  "good_first_issues": [
-  {
-   "number": 1126,
-   "title": "Translate chapter 8 (reviews) to Hebrew",
-   "labels": [
-    "translation"
-   ],
-   "claimed": false,
-   "created_at": "2026-12-31T15:05:20Z"
-  },
   {
    "number": 1081,
    "title": "Translate chapter 10 (reading a codebase) to Polish",
@@ -1408,15 +1389,6 @@
    ],
    "claimed": false,
    "created_at": "2026-12-28T17:30:27Z"
-  },
-  {
-   "number": 1016,
-   "title": "For you: checkbox to leave starred repos out of the profile",
-   "labels": [
-    "website"
-   ],
-   "claimed": false,
-   "created_at": "2026-12-25T11:41:57Z"
   },
   {
    "number": 998,
@@ -1445,6 +1417,24 @@
    ],
    "claimed": false,
    "created_at": "2026-12-19T12:57:22Z"
+  },
+  {
+   "number": 1126,
+   "title": "Translate chapter 8 (reviews) to Hebrew",
+   "labels": [
+    "translation"
+   ],
+   "claimed": true,
+   "created_at": "2026-12-31T15:05:20Z"
+  },
+  {
+   "number": 1016,
+   "title": "For you: checkbox to leave starred repos out of the profile",
+   "labels": [
+    "website"
+   ],
+   "claimed": true,
+   "created_at": "2026-12-25T11:41:57Z"
   },
   {
    "number": 968,
